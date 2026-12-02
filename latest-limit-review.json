@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-01",
-  "observedAt": "2026-12-01T23:58:27+08:00",
+  "observedAt": "2026-12-02T12:25:57+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -403,28 +403,6 @@
   ],
   "stocks": [
     {
-      "code": "000158",
-      "name": "常山北明",
-      "industry": "IT服务Ⅱ",
-      "boards": 4,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "10/5",
-      "turnover": 272314368.0,
-      "openCount": 0
-    },
-    {
-      "code": "000766",
-      "name": "通化金马",
-      "industry": "化学制药",
-      "boards": 3,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "7/4",
-      "turnover": 76968974.0,
-      "openCount": 0
-    },
-    {
       "code": "002197",
       "name": "证通电子",
       "industry": "计算机设",
@@ -433,6 +411,17 @@
       "lastSeal": "09:25:00",
       "limitStats": "10/6",
       "turnover": 194525522.0,
+      "openCount": 0
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "industry": "IT服务Ⅱ",
+      "boards": 4,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:25:00",
+      "limitStats": "10/5",
+      "turnover": 272314368.0,
       "openCount": 0
     },
     {
@@ -447,17 +436,6 @@
       "openCount": 1
     },
     {
-      "code": "600743",
-      "name": "华远控股",
-      "industry": "房地产服",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "11:04:12",
-      "limitStats": "1/1",
-      "turnover": 162975693.0,
-      "openCount": 1
-    },
-    {
       "code": "603373",
       "name": "安邦护卫",
       "industry": "专业服务",
@@ -467,6 +445,28 @@
       "limitStats": "4/4",
       "turnover": 14466920.0,
       "openCount": 0
+    },
+    {
+      "code": "000766",
+      "name": "通化金马",
+      "industry": "化学制药",
+      "boards": 3,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:25:00",
+      "limitStats": "7/4",
+      "turnover": 76968974.0,
+      "openCount": 0
+    },
+    {
+      "code": "600743",
+      "name": "华远控股",
+      "industry": "房地产服",
+      "boards": 1,
+      "firstSeal": "09:25:00",
+      "lastSeal": "11:04:12",
+      "limitStats": "1/1",
+      "turnover": 162975693.0,
+      "openCount": 1
     },
     {
       "code": "600738",
@@ -513,17 +513,6 @@
       "openCount": 2
     },
     {
-      "code": "600165",
-      "name": "宁科生物",
-      "industry": "化学制品",
-      "boards": 2,
-      "firstSeal": "09:30:02",
-      "lastSeal": "09:30:02",
-      "limitStats": "2/2",
-      "turnover": 35276950.0,
-      "openCount": 0
-    },
-    {
       "code": "600641",
       "name": "先导基电",
       "industry": "半导体",
@@ -532,6 +521,17 @@
       "lastSeal": "09:30:02",
       "limitStats": "3/3",
       "turnover": 1108631760.0,
+      "openCount": 0
+    },
+    {
+      "code": "600165",
+      "name": "宁科生物",
+      "industry": "化学制品",
+      "boards": 2,
+      "firstSeal": "09:30:02",
+      "lastSeal": "09:30:02",
+      "limitStats": "2/2",
+      "turnover": 35276950.0,
       "openCount": 0
     },
     {
