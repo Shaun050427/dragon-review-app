@@ -24,10 +24,6 @@
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
     {
-      "code": "601123",
-      "reason": "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable> | 腾讯备用前复权: ValueError: 缺指数日线/明确前复权日线"
-    },
-    {
       "code": "603580",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
@@ -46,14 +42,6 @@
     {
       "code": "600293",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
-    },
-    {
-      "code": "600189",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 腾讯行情返回异常"
-    },
-    {
-      "code": "600241",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 腾讯行情返回异常"
     },
     {
       "code": "605303",
@@ -133,7 +121,7 @@
     },
     {
       "code": "603030",
-      "reason": "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out> | 腾讯备用前复权: ValueError: 历史未覆盖所选交易日；拒绝用旧价格替代"
+      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 历史未覆盖所选交易日；拒绝用旧价格替代"
     },
     {
       "code": "000711",
@@ -181,7 +169,7 @@
     },
     {
       "code": "600165",
-      "reason": "本批采集预算用尽；候选保留，下次补齐"
+      "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     }
   ],
   "rows": [
@@ -4621,6 +4609,131 @@
       "attempt": 7,
       "boardAge": 39,
       "activeAge": 39,
+      "environment": "未标注",
+      "priority": "数据待核",
+      "forwardReturnPct": null,
+      "netReturnPct": null,
+      "realizedR": null,
+      "mfePct": null,
+      "maePct": null,
+      "overnightGapPct": null,
+      "t1LowPct": null,
+      "plannedRewardRisk": null,
+      "executionStatus": "缺分钟信号和成交证据",
+      "status": "归档或日线缺口",
+      "panicVolume": "非跌停或待核"
+    },
+    {
+      "code": "600241",
+      "signalDate": "2026-11-04",
+      "cluster": "600241",
+      "cycle": "2026-11-03",
+      "leaderClass": "C2",
+      "strategy": "S0候选",
+      "period": 5,
+      "attempt": 1,
+      "boardAge": 1,
+      "activeAge": 15,
+      "environment": "未标注",
+      "priority": "数据待核",
+      "forwardReturnPct": null,
+      "netReturnPct": null,
+      "realizedR": null,
+      "mfePct": null,
+      "maePct": null,
+      "overnightGapPct": null,
+      "t1LowPct": null,
+      "plannedRewardRisk": null,
+      "executionStatus": "缺分钟信号和成交证据",
+      "status": "归档或日线缺口",
+      "panicVolume": "非跌停或待核"
+    },
+    {
+      "code": "600241",
+      "signalDate": "2026-11-04",
+      "cluster": "600241",
+      "cycle": "2026-11-03",
+      "leaderClass": "C2",
+      "strategy": "S1候选",
+      "period": 10,
+      "attempt": 1,
+      "boardAge": 1,
+      "activeAge": 15,
+      "environment": "未标注",
+      "priority": "数据待核",
+      "forwardReturnPct": null,
+      "netReturnPct": null,
+      "realizedR": null,
+      "mfePct": null,
+      "maePct": null,
+      "overnightGapPct": null,
+      "t1LowPct": null,
+      "plannedRewardRisk": null,
+      "executionStatus": "缺分钟信号和成交证据",
+      "status": "归档或日线缺口",
+      "panicVolume": "非跌停或待核"
+    },
+    {
+      "code": "600241",
+      "signalDate": "2026-11-13",
+      "cluster": "600241",
+      "cycle": "2026-11-03",
+      "leaderClass": "C2",
+      "strategy": "S1候选",
+      "period": 10,
+      "attempt": 2,
+      "boardAge": 8,
+      "activeAge": 22,
+      "environment": "未标注",
+      "priority": "数据待核",
+      "forwardReturnPct": null,
+      "netReturnPct": null,
+      "realizedR": null,
+      "mfePct": null,
+      "maePct": null,
+      "overnightGapPct": null,
+      "t1LowPct": null,
+      "plannedRewardRisk": null,
+      "executionStatus": "缺分钟信号和成交证据",
+      "status": "归档或日线缺口",
+      "panicVolume": "非跌停或待核"
+    },
+    {
+      "code": "600241",
+      "signalDate": "2026-11-24",
+      "cluster": "600241",
+      "cycle": "2026-11-03",
+      "leaderClass": "C2",
+      "strategy": "S0候选",
+      "period": 5,
+      "attempt": 2,
+      "boardAge": 15,
+      "activeAge": 29,
+      "environment": "未标注",
+      "priority": "数据待核",
+      "forwardReturnPct": null,
+      "netReturnPct": null,
+      "realizedR": null,
+      "mfePct": null,
+      "maePct": null,
+      "overnightGapPct": null,
+      "t1LowPct": null,
+      "plannedRewardRisk": null,
+      "executionStatus": "缺分钟信号和成交证据",
+      "status": "归档或日线缺口",
+      "panicVolume": "非跌停或待核"
+    },
+    {
+      "code": "600241",
+      "signalDate": "2026-11-30",
+      "cluster": "600241",
+      "cycle": "2026-11-03",
+      "leaderClass": "C2",
+      "strategy": "S1候选",
+      "period": 10,
+      "attempt": 3,
+      "boardAge": 19,
+      "activeAge": 33,
       "environment": "未标注",
       "priority": "数据待核",
       "forwardReturnPct": null,
@@ -14412,9 +14525,9 @@
     }
   ],
   "descriptive": {
-    "samples": 569,
+    "samples": 574,
     "completed": 0,
-    "stockClusters": 81,
+    "stockClusters": 82,
     "winRatePct": null,
     "meanReturnPct": null,
     "payoffRatio": null,
@@ -14427,9 +14540,9 @@
     "warning": "样本不足30或同股相关，不能判定优势"
   },
   "executable": {
-    "samples": 569,
+    "samples": 574,
     "completed": 0,
-    "stockClusters": 81,
+    "stockClusters": 82,
     "winRatePct": null,
     "meanReturnPct": null,
     "payoffRatio": null,
@@ -17883,9 +17996,9 @@
       "activeClock": "20日以上",
       "panicVolume": "非跌停或待核",
       "descriptive": {
-        "samples": 2,
+        "samples": 3,
         "completed": 0,
-        "stockClusters": 2,
+        "stockClusters": 3,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -17898,9 +18011,9 @@
         "warning": "样本不足30或同股相关，不能判定优势"
       },
       "executable": {
-        "samples": 2,
+        "samples": 3,
         "completed": 0,
-        "stockClusters": 2,
+        "stockClusters": 3,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -18468,9 +18581,9 @@
       "activeClock": "11—20日",
       "panicVolume": "非跌停或待核",
       "descriptive": {
-        "samples": 9,
+        "samples": 10,
         "completed": 0,
-        "stockClusters": 7,
+        "stockClusters": 8,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -18483,9 +18596,9 @@
         "warning": "样本不足30或同股相关，不能判定优势"
       },
       "executable": {
-        "samples": 9,
+        "samples": 10,
         "completed": 0,
-        "stockClusters": 7,
+        "stockClusters": 8,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -18624,9 +18737,9 @@
       "activeClock": "20日以上",
       "panicVolume": "非跌停或待核",
       "descriptive": {
-        "samples": 2,
+        "samples": 3,
         "completed": 0,
-        "stockClusters": 2,
+        "stockClusters": 3,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -18639,9 +18752,9 @@
         "warning": "样本不足30或同股相关，不能判定优势"
       },
       "executable": {
-        "samples": 2,
+        "samples": 3,
         "completed": 0,
-        "stockClusters": 2,
+        "stockClusters": 3,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -18856,6 +18969,45 @@
       "touch": "重复",
       "boardClock": "6—10日",
       "activeClock": "11—20日",
+      "panicVolume": "非跌停或待核",
+      "descriptive": {
+        "samples": 1,
+        "completed": 0,
+        "stockClusters": 1,
+        "winRatePct": null,
+        "meanReturnPct": null,
+        "payoffRatio": null,
+        "expectedR": null,
+        "rSamples": 0,
+        "meanMfePct": null,
+        "meanMaePct": null,
+        "worstOvernightGapPct": null,
+        "worstT1LowPct": null,
+        "warning": "样本不足30或同股相关，不能判定优势"
+      },
+      "executable": {
+        "samples": 1,
+        "completed": 0,
+        "stockClusters": 1,
+        "winRatePct": null,
+        "meanReturnPct": null,
+        "payoffRatio": null,
+        "expectedR": null,
+        "rSamples": 0,
+        "meanMfePct": null,
+        "meanMaePct": null,
+        "worstOvernightGapPct": null,
+        "worstT1LowPct": null,
+        "warning": "样本不足30或同股相关，不能判定优势"
+      }
+    },
+    {
+      "leaderClass": "C2",
+      "strategy": "S1候选",
+      "period": 10,
+      "touch": "重复",
+      "boardClock": "6—10日",
+      "activeClock": "20日以上",
       "panicVolume": "非跌停或待核",
       "descriptive": {
         "samples": 1,
@@ -19131,9 +19283,9 @@
       "activeClock": "11—20日",
       "panicVolume": "非跌停或待核",
       "descriptive": {
-        "samples": 8,
+        "samples": 9,
         "completed": 0,
-        "stockClusters": 6,
+        "stockClusters": 7,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
@@ -19146,9 +19298,9 @@
         "warning": "样本不足30或同股相关，不能判定优势"
       },
       "executable": {
-        "samples": 8,
+        "samples": 9,
         "completed": 0,
-        "stockClusters": 6,
+        "stockClusters": 7,
         "winRatePct": null,
         "meanReturnPct": null,
         "payoffRatio": null,
