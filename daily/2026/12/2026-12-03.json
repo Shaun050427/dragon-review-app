@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-03",
-  "observedAt": "2026-12-04T09:00:43+08:00",
+  "observedAt": "2026-12-04T14:57:57+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -45,9 +45,9 @@
       "002388"
     ],
     "1": [
-      "002226",
       "002037",
       "002246",
+      "002226",
       "600378",
       "002096",
       "600500",
@@ -126,9 +126,9 @@
       "name": "化学制品",
       "count": 22,
       "codes": [
-        "002226",
         "002037",
         "002246",
+        "002226",
         "600378",
         "002096",
         "600500",
@@ -399,17 +399,6 @@
   ],
   "stocks": [
     {
-      "code": "002226",
-      "name": "江南化工",
-      "industry": "化学制品",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "1/1",
-      "turnover": 109417891.0,
-      "openCount": 0
-    },
-    {
       "code": "002037",
       "name": "保利联合",
       "industry": "化学制品",
@@ -443,6 +432,17 @@
       "openCount": 1
     },
     {
+      "code": "002226",
+      "name": "江南化工",
+      "industry": "化学制品",
+      "boards": 1,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:25:00",
+      "limitStats": "1/1",
+      "turnover": 109417891.0,
+      "openCount": 0
+    },
+    {
       "code": "600378",
       "name": "昊华科技",
       "industry": "化学制品",
@@ -465,17 +465,6 @@
       "openCount": 0
     },
     {
-      "code": "000536",
-      "name": "华映科技",
-      "industry": "光学光电",
-      "boards": 2,
-      "firstSeal": "09:30:00",
-      "lastSeal": "09:30:00",
-      "limitStats": "2/2",
-      "turnover": 299642688.0,
-      "openCount": 0
-    },
-    {
       "code": "002096",
       "name": "易普力",
       "industry": "化学制品",
@@ -484,6 +473,17 @@
       "lastSeal": "09:30:00",
       "limitStats": "1/1",
       "turnover": 75571054.0,
+      "openCount": 0
+    },
+    {
+      "code": "000536",
+      "name": "华映科技",
+      "industry": "光学光电",
+      "boards": 2,
+      "firstSeal": "09:30:00",
+      "lastSeal": "09:30:00",
+      "limitStats": "2/2",
+      "turnover": 299642688.0,
       "openCount": 0
     },
     {
