@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "tradeDate": "2026-12-04",
-  "observedAt": "2026-12-05T15:36:21+08:00",
+  "tradeDate": "2026-12-07",
+  "observedAt": "2026-12-08T04:44:53+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
-      "requestedDate": "20261204"
+      "requestedDate": "20261207"
     },
     "broken": {
       "status": "normalized",
-      "requestedDate": "20261204"
+      "requestedDate": "20261207"
     }
   },
   "sources": {
@@ -18,111 +18,171 @@
     "lhb": "东方财富龙虎榜详情 / AKShare；仅榜单净买额，不归因自然人"
   },
   "counts": {
-    "limitUp": 37,
-    "limitDown": 57,
-    "broken": 27,
-    "firstBoard": 27
+    "limitUp": 51,
+    "limitDown": 42,
+    "broken": 23,
+    "firstBoard": 41
   },
   "ladder": {
+    "4": [
+      "000536",
+      "603232"
+    ],
     "3": [
-      "600198",
-      "603232",
-      "000536"
+      "000555",
+      "001255",
+      "002268"
     ],
     "2": [
-      "000555",
-      "002226",
-      "002268",
-      "001255",
-      "688489",
-      "000545",
-      "603169"
-    ],
-    "1": [
       "603038",
       "603838",
-      "600120",
-      "000521",
-      "600571",
-      "002086",
-      "600171",
-      "605018",
-      "002298",
-      "688081",
-      "002026",
-      "000066",
-      "600410",
-      "688709",
-      "000628",
-      "603919",
       "002855",
-      "688656",
-      "600371",
-      "000417",
-      "002042",
-      "600839",
-      "300366",
-      "002889",
-      "600895",
-      "002959",
-      "600156"
+      "000521",
+      "603919"
+    ],
+    "1": [
+      "000711",
+      "603273",
+      "002578",
+      "603118",
+      "002161",
+      "002195",
+      "300741",
+      "600356",
+      "002713",
+      "000721",
+      "002076",
+      "002868",
+      "003005",
+      "002173",
+      "603080",
+      "603610",
+      "301311",
+      "603983",
+      "000890",
+      "600235",
+      "601579",
+      "000062",
+      "603112",
+      "603040",
+      "002172",
+      "002990",
+      "300050",
+      "600280",
+      "003010",
+      "601778",
+      "300946",
+      "603708",
+      "001306",
+      "002568",
+      "600983",
+      "002372",
+      "605338",
+      "002900",
+      "000786",
+      "603737",
+      "600059"
     ]
   },
   "industries": [
+    {
+      "name": "装修建材",
+      "count": 4,
+      "codes": [
+        "603038",
+        "002372",
+        "000786",
+        "603737"
+      ]
+    },
     {
       "name": "IT服务Ⅱ",
       "count": 3,
       "codes": [
         "000555",
-        "600571",
-        "600410"
+        "002195",
+        "003005"
       ]
     },
     {
-      "name": "计算机设",
+      "name": "通用设备",
       "count": 3,
       "codes": [
-        "002268",
-        "688489",
-        "000066"
+        "301311",
+        "300946",
+        "001306"
       ]
     },
     {
-      "name": "半导体",
-      "count": 2,
+      "name": "非白酒",
+      "count": 3,
       "codes": [
-        "600171",
-        "688709"
-      ]
-    },
-    {
-      "name": "纺织制造",
-      "count": 2,
-      "codes": [
-        "002042",
-        "600156"
-      ]
-    },
-    {
-      "name": "软件开发",
-      "count": 2,
-      "codes": [
-        "603232",
-        "300366"
+        "601579",
+        "002568",
+        "600059"
       ]
     },
     {
       "name": "一般零售",
-      "count": 1,
+      "count": 2,
       "codes": [
-        "000417"
+        "600280",
+        "603708"
       ]
     },
     {
-      "name": "专用设备",
+      "name": "其他电子",
+      "count": 2,
+      "codes": [
+        "002161",
+        "000062"
+      ]
+    },
+    {
+      "name": "医疗服务",
+      "count": 2,
+      "codes": [
+        "002173",
+        "002172"
+      ]
+    },
+    {
+      "name": "家居用品",
+      "count": 2,
+      "codes": [
+        "603838",
+        "603610"
+      ]
+    },
+    {
+      "name": "白色家电",
+      "count": 2,
+      "codes": [
+        "000521",
+        "600983"
+      ]
+    },
+    {
+      "name": "计算机设",
+      "count": 2,
+      "codes": [
+        "002268",
+        "002990"
+      ]
+    },
+    {
+      "name": "造纸",
+      "count": 2,
+      "codes": [
+        "600356",
+        "600235"
+      ]
+    },
+    {
+      "name": "互联网电",
       "count": 1,
       "codes": [
-        "603169"
+        "003010"
       ]
     },
     {
@@ -133,38 +193,31 @@
       ]
     },
     {
-      "name": "军工电子",
+      "name": "动物保健",
       "count": 1,
       "codes": [
-        "688081"
+        "002868"
       ]
     },
     {
-      "name": "农产品加",
+      "name": "化妆品",
       "count": 1,
       "codes": [
-        "002086"
+        "603983"
       ]
     },
     {
       "name": "化学制品",
       "count": 1,
       "codes": [
-        "002226"
+        "300741"
       ]
     },
     {
-      "name": "化学原料",
+      "name": "化学制药",
       "count": 1,
       "codes": [
-        "000545"
-      ]
-    },
-    {
-      "name": "医疗器械",
-      "count": 1,
-      "codes": [
-        "688656"
+        "002900"
       ]
     },
     {
@@ -175,45 +228,31 @@
       ]
     },
     {
-      "name": "多元金融",
+      "name": "家电零部",
       "count": 1,
       "codes": [
-        "600120"
+        "603112"
       ]
     },
     {
-      "name": "家居用品",
+      "name": "工业金属",
       "count": 1,
       "codes": [
-        "603838"
+        "002578"
       ]
     },
     {
-      "name": "小家电",
+      "name": "工程机械",
       "count": 1,
       "codes": [
-        "002959"
-      ]
-    },
-    {
-      "name": "房地产开",
-      "count": 1,
-      "codes": [
-        "600895"
-      ]
-    },
-    {
-      "name": "房屋建设",
-      "count": 1,
-      "codes": [
-        "000628"
+        "603273"
       ]
     },
     {
       "name": "汽车零部",
       "count": 1,
       "codes": [
-        "605018"
+        "603040"
       ]
     },
     {
@@ -224,24 +263,38 @@
       ]
     },
     {
-      "name": "物流",
+      "name": "照明设备",
       "count": 1,
       "codes": [
-        "002889"
+        "002076"
       ]
     },
     {
-      "name": "电网设备",
+      "name": "燃气Ⅱ",
       "count": 1,
       "codes": [
-        "002298"
+        "603080"
       ]
     },
     {
-      "name": "白色家电",
+      "name": "环保设备",
       "count": 1,
       "codes": [
-        "000521"
+        "000890"
+      ]
+    },
+    {
+      "name": "环境治理",
+      "count": 1,
+      "codes": [
+        "000711"
+      ]
+    },
+    {
+      "name": "电力",
+      "count": 1,
+      "codes": [
+        "601778"
       ]
     },
     {
@@ -252,679 +305,625 @@
       ]
     },
     {
-      "name": "种植业",
+      "name": "装修装饰",
       "count": 1,
       "codes": [
-        "600371"
+        "002713"
       ]
     },
     {
-      "name": "装修建材",
+      "name": "软件开发",
       "count": 1,
       "codes": [
-        "603038"
+        "603232"
+      ]
+    },
+    {
+      "name": "通信服务",
+      "count": 1,
+      "codes": [
+        "300050"
       ]
     },
     {
       "name": "通信设备",
       "count": 1,
       "codes": [
-        "600198"
+        "603118"
       ]
     },
     {
-      "name": "通用设备",
+      "name": "酒店餐饮",
       "count": 1,
       "codes": [
-        "002026"
+        "000721"
       ]
     },
     {
-      "name": "黑色家电",
+      "name": "食品加工",
       "count": 1,
       "codes": [
-        "600839"
+        "605338"
       ]
     }
   ],
   "stocks": [
     {
-      "code": "000555",
-      "name": "神州信息",
-      "industry": "IT服务Ⅱ",
-      "boards": 2,
+      "code": "000536",
+      "name": "华映科技",
+      "industry": "光学光电",
+      "boards": 4,
       "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "6/3",
-      "turnover": 208107290.0,
-      "openCount": 0
+      "lastSeal": "13:24:33",
+      "limitStats": "4/4",
+      "turnover": 1416743040.0,
+      "openCount": 3
     },
     {
-      "code": "002226",
-      "name": "江南化工",
-      "industry": "化学制品",
-      "boards": 2,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "2/2",
-      "turnover": 1422989248.0,
-      "openCount": 0
-    },
-    {
-      "code": "002268",
-      "name": "电科网安",
-      "industry": "计算机设",
-      "boards": 2,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "5/3",
-      "turnover": 269531872.0,
+      "code": "603232",
+      "name": "格尔软件",
+      "industry": "软件开发",
+      "boards": 4,
+      "firstSeal": "09:25:01",
+      "lastSeal": "09:25:01",
+      "limitStats": "6/5",
+      "turnover": 113330054.0,
       "openCount": 0
     },
     {
       "code": "603038",
       "name": "华立股份",
       "industry": "装修建材",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "14:03:57",
-      "limitStats": "1/1",
-      "turnover": 297847472.0,
-      "openCount": 1
+      "boards": 2,
+      "firstSeal": "09:25:02",
+      "lastSeal": "09:25:02",
+      "limitStats": "2/2",
+      "turnover": 53960787.0,
+      "openCount": 0
     },
     {
       "code": "603838",
       "name": "四通股份",
       "industry": "家居用品",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "1/1",
-      "turnover": 8100514.0,
-      "openCount": 0
-    },
-    {
-      "code": "600198",
-      "name": "大唐电信",
-      "industry": "通信设备",
-      "boards": 3,
-      "firstSeal": "09:25:01",
-      "lastSeal": "10:42:28",
-      "limitStats": "3/3",
-      "turnover": 716841104.0,
-      "openCount": 2
-    },
-    {
-      "code": "603232",
-      "name": "格尔软件",
-      "industry": "软件开发",
-      "boards": 3,
-      "firstSeal": "09:25:01",
-      "lastSeal": "09:25:01",
-      "limitStats": "5/4",
-      "turnover": 135808978.0,
-      "openCount": 0
-    },
-    {
-      "code": "600120",
-      "name": "浙江东方",
-      "industry": "多元金融",
-      "boards": 1,
-      "firstSeal": "09:30:06",
-      "lastSeal": "14:54:42",
-      "limitStats": "1/1",
-      "turnover": 1138455840.0,
-      "openCount": 10
-    },
-    {
-      "code": "001255",
-      "name": "博菲电气",
-      "industry": "塑料",
       "boards": 2,
-      "firstSeal": "09:31:21",
-      "lastSeal": "09:31:21",
+      "firstSeal": "09:25:02",
+      "lastSeal": "09:25:02",
       "limitStats": "2/2",
-      "turnover": 76479042.0,
+      "turnover": 4782459.0,
+      "openCount": 0
+    },
+    {
+      "code": "002855",
+      "name": "捷荣技术",
+      "industry": "消费电子",
+      "boards": 2,
+      "firstSeal": "09:30:00",
+      "lastSeal": "09:30:00",
+      "limitStats": "2/2",
+      "turnover": 81767637.0,
+      "openCount": 0
+    },
+    {
+      "code": "000555",
+      "name": "神州信息",
+      "industry": "IT服务Ⅱ",
+      "boards": 3,
+      "firstSeal": "09:30:03",
+      "lastSeal": "09:30:03",
+      "limitStats": "7/4",
+      "turnover": 681579008.0,
+      "openCount": 0
+    },
+    {
+      "code": "000711",
+      "name": "京蓝科技",
+      "industry": "环境治理",
+      "boards": 1,
+      "firstSeal": "09:30:24",
+      "lastSeal": "09:30:24",
+      "limitStats": "1/1",
+      "turnover": 317339872.0,
+      "openCount": 0
+    },
+    {
+      "code": "603273",
+      "name": "天元智能",
+      "industry": "工程机械",
+      "boards": 1,
+      "firstSeal": "09:30:26",
+      "lastSeal": "09:30:26",
+      "limitStats": "1/1",
+      "turnover": 24046892.0,
       "openCount": 0
     },
     {
       "code": "000521",
       "name": "长虹美菱",
       "industry": "白色家电",
-      "boards": 1,
-      "firstSeal": "09:31:48",
-      "lastSeal": "09:31:48",
-      "limitStats": "1/1",
-      "turnover": 157155708.0,
-      "openCount": 0
-    },
-    {
-      "code": "600571",
-      "name": "信雅达",
-      "industry": "IT服务Ⅱ",
-      "boards": 1,
-      "firstSeal": "09:32:02",
-      "lastSeal": "11:29:29",
-      "limitStats": "1/1",
-      "turnover": 681249248.0,
-      "openCount": 7
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "industry": "农产品加",
-      "boards": 1,
-      "firstSeal": "09:34:39",
-      "lastSeal": "10:00:24",
-      "limitStats": "11/6",
-      "turnover": 2499368272.0,
-      "openCount": 3
-    },
-    {
-      "code": "600171",
-      "name": "上海贝岭",
-      "industry": "半导体",
-      "boards": 1,
-      "firstSeal": "09:37:52",
-      "lastSeal": "13:58:43",
-      "limitStats": "1/1",
-      "turnover": 713104576.0,
-      "openCount": 1
-    },
-    {
-      "code": "605018",
-      "name": "长华集团",
-      "industry": "汽车零部",
-      "boards": 1,
-      "firstSeal": "09:38:25",
-      "lastSeal": "13:49:04",
-      "limitStats": "1/1",
-      "turnover": 523033424.0,
-      "openCount": 7
-    },
-    {
-      "code": "688489",
-      "name": "三未信安",
-      "industry": "计算机设",
       "boards": 2,
-      "firstSeal": "09:38:55",
-      "lastSeal": "14:51:37",
-      "limitStats": "5/3",
-      "turnover": 1296869184.0,
-      "openCount": 1
-    },
-    {
-      "code": "002298",
-      "name": "中电鑫龙",
-      "industry": "电网设备",
-      "boards": 1,
-      "firstSeal": "09:39:45",
-      "lastSeal": "09:39:45",
-      "limitStats": "7/4",
-      "turnover": 492215776.0,
-      "openCount": 0
-    },
-    {
-      "code": "688081",
-      "name": "兴图新科",
-      "industry": "军工电子",
-      "boards": 1,
-      "firstSeal": "09:39:56",
-      "lastSeal": "10:05:17",
-      "limitStats": "1/1",
-      "turnover": 138215116.0,
+      "firstSeal": "09:30:39",
+      "lastSeal": "09:41:33",
+      "limitStats": "2/2",
+      "turnover": 624558112.0,
       "openCount": 2
     },
     {
-      "code": "002026",
-      "name": "山东威达",
+      "code": "002578",
+      "name": "闽发铝业",
+      "industry": "工业金属",
+      "boards": 1,
+      "firstSeal": "09:30:51",
+      "lastSeal": "09:53:30",
+      "limitStats": "1/1",
+      "turnover": 584404160.0,
+      "openCount": 2
+    },
+    {
+      "code": "603118",
+      "name": "共进股份",
+      "industry": "通信设备",
+      "boards": 1,
+      "firstSeal": "09:31:28",
+      "lastSeal": "09:31:49",
+      "limitStats": "1/1",
+      "turnover": 639594736.0,
+      "openCount": 1
+    },
+    {
+      "code": "002161",
+      "name": "远 望 谷",
+      "industry": "其他电子",
+      "boards": 1,
+      "firstSeal": "09:32:30",
+      "lastSeal": "09:32:30",
+      "limitStats": "1/1",
+      "turnover": 100246959.0,
+      "openCount": 0
+    },
+    {
+      "code": "002195",
+      "name": "岩山科技",
+      "industry": "IT服务Ⅱ",
+      "boards": 1,
+      "firstSeal": "09:32:33",
+      "lastSeal": "09:32:33",
+      "limitStats": "1/1",
+      "turnover": 648232192.0,
+      "openCount": 0
+    },
+    {
+      "code": "300741",
+      "name": "华宝股份",
+      "industry": "化学制品",
+      "boards": 1,
+      "firstSeal": "09:33:09",
+      "lastSeal": "09:33:09",
+      "limitStats": "1/1",
+      "turnover": 317987040.0,
+      "openCount": 0
+    },
+    {
+      "code": "001255",
+      "name": "博菲电气",
+      "industry": "塑料",
+      "boards": 3,
+      "firstSeal": "09:33:48",
+      "lastSeal": "09:35:48",
+      "limitStats": "3/3",
+      "turnover": 300209104.0,
+      "openCount": 2
+    },
+    {
+      "code": "600356",
+      "name": "恒丰纸业",
+      "industry": "造纸",
+      "boards": 1,
+      "firstSeal": "09:34:11",
+      "lastSeal": "09:36:23",
+      "limitStats": "1/1",
+      "turnover": 139459208.0,
+      "openCount": 2
+    },
+    {
+      "code": "002713",
+      "name": "东易日盛",
+      "industry": "装修装饰",
+      "boards": 1,
+      "firstSeal": "09:34:36",
+      "lastSeal": "09:34:36",
+      "limitStats": "1/1",
+      "turnover": 97498413.0,
+      "openCount": 0
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "industry": "计算机设",
+      "boards": 3,
+      "firstSeal": "09:34:57",
+      "lastSeal": "10:33:03",
+      "limitStats": "6/4",
+      "turnover": 2988599072.0,
+      "openCount": 4
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "industry": "酒店餐饮",
+      "boards": 1,
+      "firstSeal": "09:37:54",
+      "lastSeal": "09:37:54",
+      "limitStats": "4/2",
+      "turnover": 195869239.0,
+      "openCount": 0
+    },
+    {
+      "code": "002076",
+      "name": "星光股份",
+      "industry": "照明设备",
+      "boards": 1,
+      "firstSeal": "09:38:00",
+      "lastSeal": "09:38:00",
+      "limitStats": "5/3",
+      "turnover": 431414400.0,
+      "openCount": 0
+    },
+    {
+      "code": "002868",
+      "name": "绿康生化",
+      "industry": "动物保健",
+      "boards": 1,
+      "firstSeal": "09:39:15",
+      "lastSeal": "09:44:54",
+      "limitStats": "1/1",
+      "turnover": 89638310.0,
+      "openCount": 1
+    },
+    {
+      "code": "003005",
+      "name": "竞业达",
+      "industry": "IT服务Ⅱ",
+      "boards": 1,
+      "firstSeal": "09:41:39",
+      "lastSeal": "09:41:39",
+      "limitStats": "1/1",
+      "turnover": 55853569.0,
+      "openCount": 0
+    },
+    {
+      "code": "002173",
+      "name": "创新医疗",
+      "industry": "医疗服务",
+      "boards": 1,
+      "firstSeal": "09:45:30",
+      "lastSeal": "14:45:48",
+      "limitStats": "1/1",
+      "turnover": 1489664368.0,
+      "openCount": 6
+    },
+    {
+      "code": "603080",
+      "name": "新疆火炬",
+      "industry": "燃气Ⅱ",
+      "boards": 1,
+      "firstSeal": "09:46:09",
+      "lastSeal": "09:46:09",
+      "limitStats": "7/4",
+      "turnover": 129667133.0,
+      "openCount": 0
+    },
+    {
+      "code": "603610",
+      "name": "麒盛科技",
+      "industry": "家居用品",
+      "boards": 1,
+      "firstSeal": "09:48:07",
+      "lastSeal": "09:49:13",
+      "limitStats": "1/1",
+      "turnover": 72906175.0,
+      "openCount": 1
+    },
+    {
+      "code": "301311",
+      "name": "昆船智能",
       "industry": "通用设备",
       "boards": 1,
-      "firstSeal": "09:41:03",
-      "lastSeal": "11:27:09",
-      "limitStats": "5/3",
-      "turnover": 1212587584.0,
-      "openCount": 3
+      "firstSeal": "09:49:21",
+      "lastSeal": "09:49:21",
+      "limitStats": "3/2",
+      "turnover": 434914672.0,
+      "openCount": 0
     },
     {
-      "code": "000066",
-      "name": "中国长城",
+      "code": "603983",
+      "name": "丸美生物",
+      "industry": "化妆品",
+      "boards": 1,
+      "firstSeal": "09:49:32",
+      "lastSeal": "09:49:32",
+      "limitStats": "1/1",
+      "turnover": 117913463.0,
+      "openCount": 0
+    },
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "industry": "环保设备",
+      "boards": 1,
+      "firstSeal": "09:52:33",
+      "lastSeal": "09:52:33",
+      "limitStats": "1/1",
+      "turnover": 63434643.0,
+      "openCount": 0
+    },
+    {
+      "code": "600235",
+      "name": "民丰特纸",
+      "industry": "造纸",
+      "boards": 1,
+      "firstSeal": "09:55:00",
+      "lastSeal": "14:52:45",
+      "limitStats": "1/1",
+      "turnover": 190536575.0,
+      "openCount": 5
+    },
+    {
+      "code": "601579",
+      "name": "会稽山",
+      "industry": "非白酒",
+      "boards": 1,
+      "firstSeal": "09:55:00",
+      "lastSeal": "09:55:00",
+      "limitStats": "1/1",
+      "turnover": 403696128.0,
+      "openCount": 0
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "industry": "其他电子",
+      "boards": 1,
+      "firstSeal": "09:55:06",
+      "lastSeal": "14:51:30",
+      "limitStats": "7/5",
+      "turnover": 4355328256.0,
+      "openCount": 4
+    },
+    {
+      "code": "603112",
+      "name": "华翔股份",
+      "industry": "家电零部",
+      "boards": 1,
+      "firstSeal": "09:57:41",
+      "lastSeal": "13:29:05",
+      "limitStats": "1/1",
+      "turnover": 591888304.0,
+      "openCount": 4
+    },
+    {
+      "code": "603040",
+      "name": "新坐标",
+      "industry": "汽车零部",
+      "boards": 1,
+      "firstSeal": "09:58:28",
+      "lastSeal": "09:58:28",
+      "limitStats": "1/1",
+      "turnover": 204331256.0,
+      "openCount": 0
+    },
+    {
+      "code": "002172",
+      "name": "澳洋健康",
+      "industry": "医疗服务",
+      "boards": 1,
+      "firstSeal": "10:00:15",
+      "lastSeal": "10:00:15",
+      "limitStats": "1/1",
+      "turnover": 472196096.0,
+      "openCount": 0
+    },
+    {
+      "code": "002990",
+      "name": "盛视科技",
       "industry": "计算机设",
       "boards": 1,
-      "firstSeal": "09:42:09",
-      "lastSeal": "10:38:27",
+      "firstSeal": "10:01:15",
+      "lastSeal": "10:09:24",
       "limitStats": "1/1",
-      "turnover": 3356695632.0,
-      "openCount": 1
-    },
-    {
-      "code": "600410",
-      "name": "华胜天成",
-      "industry": "IT服务Ⅱ",
-      "boards": 1,
-      "firstSeal": "09:42:41",
-      "lastSeal": "11:26:02",
-      "limitStats": "6/4",
-      "turnover": 11492990976.0,
-      "openCount": 4
-    },
-    {
-      "code": "000545",
-      "name": "金浦钛业",
-      "industry": "化学原料",
-      "boards": 2,
-      "firstSeal": "09:44:24",
-      "lastSeal": "09:47:33",
-      "limitStats": "2/2",
-      "turnover": 250204555.0,
-      "openCount": 1
-    },
-    {
-      "code": "688709",
-      "name": "成都华微",
-      "industry": "半导体",
-      "boards": 1,
-      "firstSeal": "09:44:52",
-      "lastSeal": "14:02:46",
-      "limitStats": "1/1",
-      "turnover": 528516176.0,
-      "openCount": 4
-    },
-    {
-      "code": "603169",
-      "name": "兰石重装",
-      "industry": "专用设备",
-      "boards": 2,
-      "firstSeal": "09:51:01",
-      "lastSeal": "11:22:49",
-      "limitStats": "2/2",
-      "turnover": 454472608.0,
-      "openCount": 3
-    },
-    {
-      "code": "000628",
-      "name": "高新发展",
-      "industry": "房屋建设",
-      "boards": 1,
-      "firstSeal": "10:01:51",
-      "lastSeal": "10:19:54",
-      "limitStats": "1/1",
-      "turnover": 1463993440.0,
+      "turnover": 496119952.0,
       "openCount": 2
+    },
+    {
+      "code": "300050",
+      "name": "世纪鼎利",
+      "industry": "通信服务",
+      "boards": 1,
+      "firstSeal": "10:07:18",
+      "lastSeal": "10:31:27",
+      "limitStats": "1/1",
+      "turnover": 305865936.0,
+      "openCount": 1
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
+      "industry": "一般零售",
+      "boards": 1,
+      "firstSeal": "10:15:35",
+      "lastSeal": "10:15:35",
+      "limitStats": "1/1",
+      "turnover": 439836208.0,
+      "openCount": 0
+    },
+    {
+      "code": "003010",
+      "name": "若羽臣",
+      "industry": "互联网电",
+      "boards": 1,
+      "firstSeal": "10:33:21",
+      "lastSeal": "10:33:21",
+      "limitStats": "1/1",
+      "turnover": 286806800.0,
+      "openCount": 0
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "industry": "电力",
+      "boards": 1,
+      "firstSeal": "10:35:18",
+      "lastSeal": "13:17:54",
+      "limitStats": "1/1",
+      "turnover": 565439696.0,
+      "openCount": 1
+    },
+    {
+      "code": "300946",
+      "name": "恒而达",
+      "industry": "通用设备",
+      "boards": 1,
+      "firstSeal": "10:48:30",
+      "lastSeal": "10:48:30",
+      "limitStats": "1/1",
+      "turnover": 250867742.0,
+      "openCount": 0
+    },
+    {
+      "code": "603708",
+      "name": "家家悦",
+      "industry": "一般零售",
+      "boards": 1,
+      "firstSeal": "10:50:18",
+      "lastSeal": "10:50:18",
+      "limitStats": "4/2",
+      "turnover": 469545600.0,
+      "openCount": 0
+    },
+    {
+      "code": "001306",
+      "name": "夏厦精密",
+      "industry": "通用设备",
+      "boards": 1,
+      "firstSeal": "10:57:12",
+      "lastSeal": "11:00:45",
+      "limitStats": "1/1",
+      "turnover": 88882679.0,
+      "openCount": 1
+    },
+    {
+      "code": "002568",
+      "name": "百润股份",
+      "industry": "非白酒",
+      "boards": 1,
+      "firstSeal": "10:58:33",
+      "lastSeal": "11:14:48",
+      "limitStats": "1/1",
+      "turnover": 534466032.0,
+      "openCount": 1
+    },
+    {
+      "code": "600983",
+      "name": "惠而浦",
+      "industry": "白色家电",
+      "boards": 1,
+      "firstSeal": "11:10:04",
+      "lastSeal": "13:06:25",
+      "limitStats": "1/1",
+      "turnover": 125160422.0,
+      "openCount": 5
     },
     {
       "code": "603919",
       "name": "金徽酒",
       "industry": "白酒Ⅱ",
+      "boards": 2,
+      "firstSeal": "13:12:02",
+      "lastSeal": "13:15:26",
+      "limitStats": "2/2",
+      "turnover": 627204784.0,
+      "openCount": 2
+    },
+    {
+      "code": "002372",
+      "name": "伟星新材",
+      "industry": "装修建材",
       "boards": 1,
-      "firstSeal": "10:15:24",
-      "lastSeal": "14:10:15",
+      "firstSeal": "13:40:42",
+      "lastSeal": "13:57:48",
       "limitStats": "1/1",
-      "turnover": 368252576.0,
+      "turnover": 271661376.0,
+      "openCount": 1
+    },
+    {
+      "code": "605338",
+      "name": "巴比食品",
+      "industry": "食品加工",
+      "boards": 1,
+      "firstSeal": "13:44:56",
+      "lastSeal": "14:54:17",
+      "limitStats": "1/1",
+      "turnover": 244564044.0,
       "openCount": 3
     },
     {
-      "code": "000536",
-      "name": "华映科技",
-      "industry": "光学光电",
-      "boards": 3,
-      "firstSeal": "10:15:36",
-      "lastSeal": "14:23:54",
-      "limitStats": "3/3",
-      "turnover": 1858665680.0,
+      "code": "002900",
+      "name": "哈三联",
+      "industry": "化学制药",
+      "boards": 1,
+      "firstSeal": "14:02:45",
+      "lastSeal": "14:27:21",
+      "limitStats": "1/1",
+      "turnover": 485265216.0,
       "openCount": 2
     },
     {
-      "code": "002855",
-      "name": "捷荣技术",
-      "industry": "消费电子",
+      "code": "000786",
+      "name": "北新建材",
+      "industry": "装修建材",
       "boards": 1,
-      "firstSeal": "10:17:06",
-      "lastSeal": "10:17:06",
+      "firstSeal": "14:10:39",
+      "lastSeal": "14:39:18",
       "limitStats": "1/1",
-      "turnover": 185668149.0,
-      "openCount": 0
-    },
-    {
-      "code": "688656",
-      "name": "浩欧博",
-      "industry": "医疗器械",
-      "boards": 1,
-      "firstSeal": "10:20:01",
-      "lastSeal": "14:08:31",
-      "limitStats": "1/1",
-      "turnover": 235844102.0,
-      "openCount": 1
-    },
-    {
-      "code": "600371",
-      "name": "万向德农",
-      "industry": "种植业",
-      "boards": 1,
-      "firstSeal": "10:21:34",
-      "lastSeal": "13:15:49",
-      "limitStats": "1/1",
-      "turnover": 828442448.0,
-      "openCount": 1
-    },
-    {
-      "code": "000417",
-      "name": "合百集团",
-      "industry": "一般零售",
-      "boards": 1,
-      "firstSeal": "10:27:06",
-      "lastSeal": "13:05:12",
-      "limitStats": "1/1",
-      "turnover": 414583936.0,
+      "turnover": 863875184.0,
       "openCount": 2
     },
     {
-      "code": "002042",
-      "name": "华孚时尚",
-      "industry": "纺织制造",
+      "code": "603737",
+      "name": "三棵树",
+      "industry": "装修建材",
       "boards": 1,
-      "firstSeal": "10:52:18",
-      "lastSeal": "10:52:18",
+      "firstSeal": "14:10:39",
+      "lastSeal": "14:10:39",
       "limitStats": "1/1",
-      "turnover": 514768832.0,
+      "turnover": 253230973.0,
       "openCount": 0
     },
     {
-      "code": "600839",
-      "name": "四川长虹",
-      "industry": "黑色家电",
+      "code": "600059",
+      "name": "古越龙山",
+      "industry": "非白酒",
       "boards": 1,
-      "firstSeal": "13:02:36",
-      "lastSeal": "13:02:36",
-      "limitStats": "6/4",
-      "turnover": 6215473664.0,
-      "openCount": 0
-    },
-    {
-      "code": "300366",
-      "name": "创意信息",
-      "industry": "软件开发",
-      "boards": 1,
-      "firstSeal": "13:05:39",
-      "lastSeal": "13:05:39",
-      "limitStats": "3/2",
-      "turnover": 1424244976.0,
-      "openCount": 0
-    },
-    {
-      "code": "002889",
-      "name": "东方嘉盛",
-      "industry": "物流",
-      "boards": 1,
-      "firstSeal": "13:15:18",
-      "lastSeal": "13:45:39",
-      "limitStats": "6/3",
-      "turnover": 760369648.0,
-      "openCount": 2
-    },
-    {
-      "code": "600895",
-      "name": "张江高科",
-      "industry": "房地产开",
-      "boards": 1,
-      "firstSeal": "13:47:49",
-      "lastSeal": "14:29:40",
+      "firstSeal": "14:20:15",
+      "lastSeal": "14:29:39",
       "limitStats": "1/1",
-      "turnover": 4089677760.0,
-      "openCount": 4
-    },
-    {
-      "code": "002959",
-      "name": "小熊电器",
-      "industry": "小家电",
-      "boards": 1,
-      "firstSeal": "13:51:24",
-      "lastSeal": "14:07:36",
-      "limitStats": "1/1",
-      "turnover": 470892848.0,
-      "openCount": 1
-    },
-    {
-      "code": "600156",
-      "name": "华升股份",
-      "industry": "纺织制造",
-      "boards": 1,
-      "firstSeal": "14:21:42",
-      "lastSeal": "14:44:39",
-      "limitStats": "1/1",
-      "turnover": 712530144.0,
+      "turnover": 685099664.0,
       "openCount": 4
     }
   ],
   "down": [
-    {
-      "code": "002199",
-      "name": "东晶电子",
-      "industry": "元件"
-    },
-    {
-      "code": "000668",
-      "name": "荣丰控股",
-      "industry": "房地产开"
-    },
-    {
-      "code": "605287",
-      "name": "德才股份",
-      "industry": "装修装饰"
-    },
-    {
-      "code": "603395",
-      "name": "红四方",
-      "industry": "农化制品"
-    },
-    {
-      "code": "002917",
-      "name": "金奥博",
-      "industry": "化学制品"
-    },
-    {
-      "code": "603948",
-      "name": "建业股份",
-      "industry": "化学制品"
-    },
-    {
-      "code": "603977",
-      "name": "国泰集团",
-      "industry": "化学制品"
-    },
-    {
-      "code": "600691",
-      "name": "潞化科技",
-      "industry": "农化制品"
-    },
-    {
-      "code": "603004",
-      "name": "鼎龙科技",
-      "industry": "化学制品"
-    },
-    {
-      "code": "600610",
-      "name": "中毅达",
-      "industry": "化学原料"
-    },
-    {
-      "code": "003042",
-      "name": "中农联合",
-      "industry": "农化制品"
-    },
-    {
-      "code": "000716",
-      "name": "黑芝麻",
-      "industry": "休闲食品"
-    },
-    {
-      "code": "002497",
-      "name": "雅化集团",
-      "industry": "化学制品"
-    },
-    {
-      "code": "603738",
-      "name": "泰晶科技",
-      "industry": "元件"
-    },
-    {
-      "code": "603887",
-      "name": "城地香江",
-      "industry": "IT服务Ⅱ"
-    },
-    {
-      "code": "601188",
-      "name": "龙江交通",
-      "industry": "铁路公路"
-    },
-    {
-      "code": "002809",
-      "name": "红墙股份",
-      "industry": "化学制品"
-    },
-    {
-      "code": "605020",
-      "name": "永和股份",
-      "industry": "化学制品"
-    },
-    {
-      "code": "002915",
-      "name": "中欣氟材",
-      "industry": "化学制品"
-    },
-    {
-      "code": "002651",
-      "name": "利君股份",
-      "industry": "航空装备"
-    },
-    {
-      "code": "600825",
-      "name": "新华传媒",
-      "industry": "出版"
-    },
-    {
-      "code": "603001",
-      "name": "奥康国际",
-      "industry": "服装家纺"
-    },
-    {
-      "code": "600814",
-      "name": "杭州解百",
-      "industry": "一般零售"
-    },
-    {
-      "code": "603583",
-      "name": "捷昌驱动",
-      "industry": "自动化设"
-    },
-    {
-      "code": "000889",
-      "name": "中嘉博创",
-      "industry": "通信服务"
-    },
-    {
-      "code": "600980",
-      "name": "北矿科技",
-      "industry": "专用设备"
-    },
-    {
-      "code": "603928",
-      "name": "兴业股份",
-      "industry": "塑料"
-    },
-    {
-      "code": "603256",
-      "name": "宏和科技",
-      "industry": "玻璃玻纤"
-    },
-    {
-      "code": "002165",
-      "name": "红 宝 丽",
-      "industry": "化学制品"
-    },
-    {
-      "code": "603373",
-      "name": "安邦护卫",
-      "industry": "专业服务"
-    },
-    {
-      "code": "002316",
-      "name": "亚联发展",
-      "industry": "综合Ⅱ"
-    },
-    {
-      "code": "603375",
-      "name": "盛景微",
-      "industry": "半导体"
-    },
-    {
-      "code": "603360",
-      "name": "百傲化学",
-      "industry": "农化制品"
-    },
-    {
-      "code": "603206",
-      "name": "嘉环科技",
-      "industry": "通信服务"
-    },
-    {
-      "code": "001358",
-      "name": "兴欣新材",
-      "industry": "化学制品"
-    },
-    {
-      "code": "002584",
-      "name": "西陇科学",
-      "industry": "电子化学"
-    },
-    {
-      "code": "002771",
-      "name": "真视通",
-      "industry": "IT服务Ⅱ"
-    },
-    {
-      "code": "600280",
-      "name": "中央商场",
-      "industry": "一般零售"
-    },
-    {
-      "code": "002046",
-      "name": "国机精工",
-      "industry": "通用设备"
-    },
-    {
-      "code": "002388",
-      "name": "新亚制程",
-      "industry": "其他电子"
-    },
-    {
-      "code": "000678",
-      "name": "襄阳轴承",
-      "industry": "汽车零部"
-    },
     {
       "code": "600227",
       "name": "赤天化",
       "industry": "农化制品"
     },
     {
-      "code": "002407",
-      "name": "多氟多",
-      "industry": "化学制品"
+      "code": "688059",
+      "name": "华锐精密",
+      "industry": "通用设备"
     },
     {
-      "code": "002872",
-      "name": "天圣制药",
-      "industry": "化学制药"
-    },
-    {
-      "code": "603067",
-      "name": "振华股份",
-      "industry": "化学原料"
-    },
-    {
-      "code": "002971",
-      "name": "和远气体",
+      "code": "003002",
+      "name": "壶化股份",
       "industry": "化学制品"
     },
     {
@@ -933,29 +932,64 @@
       "industry": "炼化及贸"
     },
     {
-      "code": "002122",
-      "name": "汇洲智能",
-      "industry": "通用设备"
+      "code": "600316",
+      "name": "洪都航空",
+      "industry": "航空装备"
     },
     {
-      "code": "002565",
-      "name": "顺灏股份",
-      "industry": "包装印刷"
+      "code": "002983",
+      "name": "芯瑞达",
+      "industry": "光学光电"
     },
     {
-      "code": "600715",
-      "name": "文投控股",
-      "industry": "游戏Ⅱ"
+      "code": "603375",
+      "name": "盛景微",
+      "industry": "半导体"
     },
     {
-      "code": "002827",
-      "name": "高争民爆",
+      "code": "003004",
+      "name": "声迅股份",
+      "industry": "计算机设"
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "industry": "汽车零部"
+    },
+    {
+      "code": "002222",
+      "name": "福晶科技",
+      "industry": "光学光电"
+    },
+    {
+      "code": "603366",
+      "name": "日出东方",
+      "industry": "厨卫电器"
+    },
+    {
+      "code": "002909",
+      "name": "集泰股份",
       "industry": "化学制品"
     },
     {
-      "code": "002148",
-      "name": "北纬科技",
-      "industry": "通信服务"
+      "code": "603823",
+      "name": "百合花",
+      "industry": "化学制品"
+    },
+    {
+      "code": "000716",
+      "name": "黑芝麻",
+      "industry": "休闲食品"
+    },
+    {
+      "code": "605018",
+      "name": "长华集团",
+      "industry": "汽车零部"
+    },
+    {
+      "code": "603358",
+      "name": "华达科技",
+      "industry": "汽车零部"
     },
     {
       "code": "000530",
@@ -963,9 +997,14 @@
       "industry": "通用设备"
     },
     {
-      "code": "603324",
-      "name": "盛剑科技",
-      "industry": "环保设备"
+      "code": "600722",
+      "name": "金牛化工",
+      "industry": "化学原料"
+    },
+    {
+      "code": "603206",
+      "name": "嘉环科技",
+      "industry": "通信服务"
     },
     {
       "code": "603960",
@@ -973,61 +1012,79 @@
       "industry": "汽车零部"
     },
     {
-      "code": "002579",
-      "name": "中京电子",
-      "industry": "元件"
+      "code": "600261",
+      "name": "阳光照明",
+      "industry": "照明设备"
     },
     {
-      "code": "603030",
-      "name": "全筑股份",
-      "industry": "装修装饰"
-    }
-  ],
-  "broken": [
-    {
-      "code": "002104",
-      "name": "恒宝股份",
-      "industry": "通信设备"
+      "code": "002388",
+      "name": "新亚制程",
+      "industry": "其他电子"
     },
     {
-      "code": "002246",
-      "name": "北化股份",
+      "code": "002026",
+      "name": "山东威达",
+      "industry": "通用设备"
+    },
+    {
+      "code": "600619",
+      "name": "海立股份",
+      "industry": "家电零部"
+    },
+    {
+      "code": "001358",
+      "name": "兴欣新材",
       "industry": "化学制品"
     },
     {
-      "code": "003029",
-      "name": "吉大正元",
+      "code": "003007",
+      "name": "直真科技",
       "industry": "软件开发"
     },
     {
-      "code": "605289",
-      "name": "罗曼股份",
-      "industry": "专业工程"
+      "code": "002265",
+      "name": "建设工业",
+      "industry": "汽车零部"
     },
     {
-      "code": "002037",
-      "name": "保利联合",
-      "industry": "化学制品"
+      "code": "002774",
+      "name": "快意电梯",
+      "industry": "专用设备"
     },
     {
-      "code": "002017",
-      "name": "东信和平",
-      "industry": "通信设备"
+      "code": "002724",
+      "name": "海洋王",
+      "industry": "照明设备"
     },
     {
-      "code": "603039",
-      "name": "泛微网络",
-      "industry": "软件开发"
+      "code": "600895",
+      "name": "张江高科",
+      "industry": "房地产开"
     },
     {
-      "code": "000802",
-      "name": "北京文化",
-      "industry": "影视院线"
-    },
-    {
-      "code": "002069",
-      "name": "獐子岛",
+      "code": "600467",
+      "name": "好当家",
       "industry": "渔业"
+    },
+    {
+      "code": "002148",
+      "name": "北纬科技",
+      "industry": "通信服务"
+    },
+    {
+      "code": "603324",
+      "name": "盛剑科技",
+      "industry": "环保设备"
+    },
+    {
+      "code": "603501",
+      "name": "豪威集团",
+      "industry": "半导体"
+    },
+    {
+      "code": "002703",
+      "name": "浙江世宝",
+      "industry": "汽车零部"
     },
     {
       "code": "002767",
@@ -1035,44 +1092,81 @@
       "industry": "通用设备"
     },
     {
-      "code": "002324",
-      "name": "普利特",
-      "industry": "塑料"
+      "code": "002037",
+      "name": "保利联合",
+      "industry": "化学制品"
     },
     {
-      "code": "000670",
-      "name": "盈方微",
-      "industry": "其他电子"
+      "code": "002036",
+      "name": "联创电子",
+      "industry": "光学光电"
     },
     {
-      "code": "002398",
-      "name": "垒知集团",
-      "industry": "水泥"
+      "code": "002246",
+      "name": "北化股份",
+      "industry": "化学制品"
     },
     {
-      "code": "600641",
-      "name": "先导基电",
-      "industry": "半导体"
+      "code": "002531",
+      "name": "天顺风能",
+      "industry": "风电设备"
     },
     {
-      "code": "603626",
-      "name": "科森科技",
-      "industry": "消费电子"
+      "code": "002226",
+      "name": "江南化工",
+      "industry": "化学制品"
     },
     {
-      "code": "002708",
-      "name": "光洋股份",
-      "industry": "汽车零部"
+      "code": "002579",
+      "name": "中京电子",
+      "industry": "元件"
+    }
+  ],
+  "broken": [
+    {
+      "code": "002298",
+      "name": "中电鑫龙",
+      "industry": "电网设备"
     },
     {
-      "code": "002164",
-      "name": "宁波东力",
-      "industry": "通用设备"
+      "code": "002093",
+      "name": "国脉科技",
+      "industry": "教育"
     },
     {
-      "code": "688262",
-      "name": "国芯科技",
-      "industry": "半导体"
+      "code": "002065",
+      "name": "东华软件",
+      "industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "002418",
+      "name": "康盛股份",
+      "industry": "家电零部"
+    },
+    {
+      "code": "002191",
+      "name": "劲嘉股份",
+      "industry": "包装印刷"
+    },
+    {
+      "code": "002718",
+      "name": "友邦吊顶",
+      "industry": "装修建材"
+    },
+    {
+      "code": "000066",
+      "name": "中国长城",
+      "industry": "计算机设"
+    },
+    {
+      "code": "002396",
+      "name": "星网锐捷",
+      "industry": "通信设备"
+    },
+    {
+      "code": "002723",
+      "name": "小崧股份",
+      "industry": "照明设备"
     },
     {
       "code": "603009",
@@ -1080,202 +1174,185 @@
       "industry": "汽车零部"
     },
     {
-      "code": "000700",
-      "name": "模塑科技",
-      "industry": "汽车零部"
+      "code": "002453",
+      "name": "华软科技",
+      "industry": "化学制品"
     },
     {
-      "code": "002432",
-      "name": "九安医疗",
-      "industry": "医疗器械"
+      "code": "600961",
+      "name": "株冶集团",
+      "industry": "工业金属"
     },
     {
-      "code": "002213",
-      "name": "大为股份",
-      "industry": "半导体"
+      "code": "002925",
+      "name": "盈趣科技",
+      "industry": "消费电子"
     },
     {
-      "code": "002642",
-      "name": "荣联科技",
-      "industry": "IT服务Ⅱ"
+      "code": "002612",
+      "name": "朗姿股份",
+      "industry": "医疗美容"
     },
     {
-      "code": "603956",
-      "name": "威派格",
-      "industry": "专用设备"
+      "code": "000417",
+      "name": "合百集团",
+      "industry": "一般零售"
     },
     {
-      "code": "301225",
-      "name": "恒勃股份",
-      "industry": "汽车零部"
+      "code": "002272",
+      "name": "川润股份",
+      "industry": "通用设备"
     },
     {
-      "code": "603893",
-      "name": "瑞芯微",
-      "industry": "半导体"
+      "code": "603151",
+      "name": "邦基科技",
+      "industry": "饲料"
     },
     {
-      "code": "003040",
-      "name": "楚天龙",
-      "industry": "通信设备"
+      "code": "002086",
+      "name": "东方海洋",
+      "industry": "农产品加"
+    },
+    {
+      "code": "000560",
+      "name": "我爱我家",
+      "industry": "房地产服"
+    },
+    {
+      "code": "600325",
+      "name": "华发股份",
+      "industry": "房地产开"
+    },
+    {
+      "code": "000002",
+      "name": "万  科Ａ",
+      "industry": "房地产开"
+    },
+    {
+      "code": "301061",
+      "name": "匠心家居",
+      "industry": "家居用品"
+    },
+    {
+      "code": "600861",
+      "name": "北京人力",
+      "industry": "专业服务"
     }
   ],
   "lhb": [
     {
-      "code": "000066",
-      "name": "中国长城",
-      "reason": "日涨幅偏离值达到7%的前5只证券",
-      "netBuy": 166287885.05
+      "code": "000062",
+      "name": "深圳华强",
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+      "netBuy": -58812497.3900001
+    },
+    {
+      "code": "000521",
+      "name": "长虹美菱",
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+      "netBuy": 42007314.8
     },
     {
       "code": "000536",
       "name": "华映科技",
       "reason": "日涨幅偏离值达到7%的前5只证券",
-      "netBuy": 42025191.11
+      "netBuy": 19038331.16
     },
     {
-      "code": "000545",
-      "name": "金浦钛业",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "netBuy": 39812468.08
-    },
-    {
-      "code": "000555",
-      "name": "神州信息",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "netBuy": 107392443.81
-    },
-    {
-      "code": "000628",
-      "name": "高新发展",
+      "code": "000786",
+      "name": "北新建材",
       "reason": "日涨幅偏离值达到7%的前5只证券",
-      "netBuy": 209257446.3
+      "netBuy": 134067505.83
     },
     {
-      "code": "001255",
-      "name": "博菲电气",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "netBuy": 11157149.85
-    },
-    {
-      "code": "002026",
-      "name": "山东威达",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "netBuy": 209830012.63
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "reason": "日换手率达到20%的前5只证券",
-      "netBuy": 275226861.0
-    },
-    {
-      "code": "002226",
-      "name": "江南化工",
+      "code": "002173",
+      "name": "创新医疗",
       "reason": "日涨幅偏离值达到7%的前5只证券",
-      "netBuy": 257422570.62
+      "netBuy": 127264959.0
     },
     {
       "code": "002268",
       "name": "电科网安",
+      "reason": "日涨幅偏离值达到7%的前5只证券",
+      "netBuy": 245009023.64
+    },
+    {
+      "code": "002855",
+      "name": "捷荣技术",
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "netBuy": 194044298.92
+      "netBuy": 43337930.0
     },
     {
-      "code": "300366",
-      "name": "创意信息",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券",
-      "netBuy": -38121018.72
+      "code": "300050",
+      "name": "世纪鼎利",
+      "reason": "日涨幅达到15%的前5只证券",
+      "netBuy": 74112784.09
     },
     {
-      "code": "600120",
-      "name": "浙江东方",
+      "code": "300741",
+      "name": "华宝股份",
+      "reason": "日涨幅达到15%的前5只证券",
+      "netBuy": 81812872.23
+    },
+    {
+      "code": "300946",
+      "name": "恒而达",
+      "reason": "日涨幅达到15%的前5只证券",
+      "netBuy": 24104118.62
+    },
+    {
+      "code": "301311",
+      "name": "昆船智能",
+      "reason": "日涨幅达到15%的前5只证券",
+      "netBuy": 86658612.2
+    },
+    {
+      "code": "600059",
+      "name": "古越龙山",
       "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "netBuy": 92701555.29
+      "netBuy": -52094609.2
     },
     {
-      "code": "600198",
-      "name": "大唐电信",
+      "code": "600235",
+      "name": "民丰特纸",
       "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "netBuy": 21601206.98
+      "netBuy": 27612979.33
     },
     {
-      "code": "600371",
-      "name": "万向德农",
-      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
-      "netBuy": 168452738.0
+      "code": "600280",
+      "name": "中央商场",
+      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+      "netBuy": 66843830.0
     },
     {
-      "code": "600410",
-      "name": "华胜天成",
-      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
-      "netBuy": 259059803.5
-    },
-    {
-      "code": "600571",
-      "name": "信雅达",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "netBuy": 24064307.11
-    },
-    {
-      "code": "600839",
-      "name": "四川长虹",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "netBuy": 43834214.9699999
-    },
-    {
-      "code": "600895",
-      "name": "张江高科",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "netBuy": 162457009.5
+      "code": "601778",
+      "name": "晶科科技",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "netBuy": 103351519.69
     },
     {
       "code": "603038",
       "name": "华立股份",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "netBuy": -1884225.99
-    },
-    {
-      "code": "603169",
-      "name": "兰石重装",
       "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "netBuy": -18660694.26
+      "netBuy": 27301050.01
     },
     {
-      "code": "603232",
-      "name": "格尔软件",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "netBuy": 18787579.79
-    },
-    {
-      "code": "605018",
-      "name": "长华集团",
+      "code": "603708",
+      "name": "家家悦",
       "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "netBuy": 35748955.33
+      "netBuy": 39033959.44
     },
     {
-      "code": "688081",
-      "name": "兴图新科",
-      "reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
-      "netBuy": 5510716.11
+      "code": "603838",
+      "name": "四通股份",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "netBuy": 9105846.0
     },
     {
-      "code": "688489",
-      "name": "三未信安",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
-      "netBuy": -215721377.14
-    },
-    {
-      "code": "688656",
-      "name": "浩欧博",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
-      "netBuy": 15618893.14
-    },
-    {
-      "code": "688709",
-      "name": "成都华微",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
-      "netBuy": 47620383.57
+      "code": "603919",
+      "name": "金徽酒",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "netBuy": -11539725.93
     }
   ]
 }
