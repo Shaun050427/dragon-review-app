@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-08",
-  "observedAt": "2026-12-08T18:52:56+08:00",
+  "observedAt": "2026-12-09T03:30:36+08:00",
   "source": "同股整段同源日线；逐股priceSource标注；涨跌停池为现有归档",
   "adjustment": "前复权qfq；采集时口径；成交量详见逐股volumeUnit；仅收盘事实",
   "calendar": {
     "schemaVersion": 1,
-    "source": "上证指数实际日K / 东方财富直连",
+    "source": "上证指数实际日K / 腾讯备用",
     "coveredFrom": "2026-05-12",
     "coveredThrough": "2026-12-08",
     "sessions": [
@@ -12266,7 +12266,7 @@
       "drawdownPct": 0.0,
       "fallingDays": 0,
       "volumeRatio": 2.8976,
-      "turnoverRate": 10.63,
+      "turnoverRate": null,
       "averages": [
         {
           "period": 5,
@@ -12298,7 +12298,7 @@
           "date": "2026-12-04",
           "close": 20.02,
           "volume": 187707.0,
-          "turnoverRate": 3.91,
+          "turnoverRate": null,
           "limitDown": false,
           "volumeRatio": 1.0672
         },
@@ -12306,7 +12306,7 @@
           "date": "2026-12-07",
           "close": 22.02,
           "volume": 189152.0,
-          "turnoverRate": 3.95,
+          "turnoverRate": null,
           "limitDown": false,
           "volumeRatio": 1.0793
         },
@@ -12314,7 +12314,7 @@
           "date": "2026-12-08",
           "close": 24.22,
           "volume": 509542.0,
-          "turnoverRate": 10.63,
+          "turnoverRate": null,
           "limitDown": false,
           "volumeRatio": 2.8976
         }
@@ -12327,7 +12327,7 @@
           "high": 17.21,
           "low": 16.82,
           "volume": 67685.0,
-          "turnoverRate": 1.41
+          "turnoverRate": null
         },
         {
           "date": "2026-05-13",
@@ -12336,7 +12336,7 @@
           "high": 18.16,
           "low": 16.91,
           "volume": 136713.0,
-          "turnoverRate": 2.85
+          "turnoverRate": null
         },
         {
           "date": "2026-05-14",
@@ -12345,7 +12345,7 @@
           "high": 19.02,
           "low": 17.71,
           "volume": 195915.0,
-          "turnoverRate": 4.09
+          "turnoverRate": null
         },
         {
           "date": "2026-05-15",
@@ -12354,7 +12354,7 @@
           "high": 18.41,
           "low": 17.53,
           "volume": 109807.0,
-          "turnoverRate": 2.29
+          "turnoverRate": null
         },
         {
           "date": "2026-05-18",
@@ -12363,7 +12363,7 @@
           "high": 17.76,
           "low": 17.42,
           "volume": 58051.0,
-          "turnoverRate": 1.21
+          "turnoverRate": null
         },
         {
           "date": "2026-05-19",
@@ -12372,7 +12372,7 @@
           "high": 18.59,
           "low": 17.29,
           "volume": 90447.0,
-          "turnoverRate": 1.89
+          "turnoverRate": null
         },
         {
           "date": "2026-05-20",
@@ -12381,7 +12381,7 @@
           "high": 17.8,
           "low": 17.23,
           "volume": 58433.0,
-          "turnoverRate": 1.22
+          "turnoverRate": null
         },
         {
           "date": "2026-05-21",
@@ -12390,7 +12390,7 @@
           "high": 17.67,
           "low": 16.89,
           "volume": 64271.0,
-          "turnoverRate": 1.34
+          "turnoverRate": null
         },
         {
           "date": "2026-05-22",
@@ -12399,7 +12399,7 @@
           "high": 17.04,
           "low": 16.73,
           "volume": 46161.0,
-          "turnoverRate": 0.96
+          "turnoverRate": null
         },
         {
           "date": "2026-05-25",
@@ -12408,7 +12408,7 @@
           "high": 17.11,
           "low": 16.73,
           "volume": 40722.0,
-          "turnoverRate": 0.85
+          "turnoverRate": null
         },
         {
           "date": "2026-05-26",
@@ -12417,7 +12417,7 @@
           "high": 16.91,
           "low": 16.39,
           "volume": 45842.0,
-          "turnoverRate": 0.96
+          "turnoverRate": null
         },
         {
           "date": "2026-05-27",
@@ -12426,7 +12426,7 @@
           "high": 16.96,
           "low": 16.21,
           "volume": 88726.0,
-          "turnoverRate": 1.85
+          "turnoverRate": null
         },
         {
           "date": "2026-05-28",
@@ -12435,7 +12435,7 @@
           "high": 16.7,
           "low": 16.17,
           "volume": 57652.0,
-          "turnoverRate": 1.2
+          "turnoverRate": null
         },
         {
           "date": "2026-05-29",
@@ -12444,7 +12444,7 @@
           "high": 17.4,
           "low": 16.22,
           "volume": 111639.0,
-          "turnoverRate": 2.33
+          "turnoverRate": null
         },
         {
           "date": "2026-06-01",
@@ -12453,7 +12453,7 @@
           "high": 16.8,
           "low": 16.21,
           "volume": 70611.0,
-          "turnoverRate": 1.47
+          "turnoverRate": null
         },
         {
           "date": "2026-06-02",
@@ -12462,7 +12462,7 @@
           "high": 16.71,
           "low": 15.98,
           "volume": 70110.0,
-          "turnoverRate": 1.46
+          "turnoverRate": null
         },
         {
           "date": "2026-06-03",
@@ -12471,7 +12471,7 @@
           "high": 16.02,
           "low": 15.63,
           "volume": 50070.0,
-          "turnoverRate": 1.04
+          "turnoverRate": null
         },
         {
           "date": "2026-06-04",
@@ -12480,7 +12480,7 @@
           "high": 16.06,
           "low": 15.61,
           "volume": 40267.0,
-          "turnoverRate": 0.84
+          "turnoverRate": null
         },
         {
           "date": "2026-06-05",
@@ -12489,7 +12489,7 @@
           "high": 16.53,
           "low": 15.73,
           "volume": 71123.0,
-          "turnoverRate": 1.48
+          "turnoverRate": null
         },
         {
           "date": "2026-06-08",
@@ -12498,7 +12498,7 @@
           "high": 16.56,
           "low": 15.6,
           "volume": 100907.0,
-          "turnoverRate": 2.1
+          "turnoverRate": null
         },
         {
           "date": "2026-06-09",
@@ -12507,7 +12507,7 @@
           "high": 15.98,
           "low": 15.31,
           "volume": 72492.0,
-          "turnoverRate": 1.51
+          "turnoverRate": null
         },
         {
           "date": "2026-06-10",
@@ -12516,7 +12516,7 @@
           "high": 16.24,
           "low": 15.74,
           "volume": 70850.0,
-          "turnoverRate": 1.48
+          "turnoverRate": null
         },
         {
           "date": "2026-06-11",
@@ -12525,7 +12525,7 @@
           "high": 15.86,
           "low": 15.24,
           "volume": 62798.0,
-          "turnoverRate": 1.31
+          "turnoverRate": null
         },
         {
           "date": "2026-06-12",
@@ -12534,7 +12534,7 @@
           "high": 15.8,
           "low": 15.05,
           "volume": 65840.0,
-          "turnoverRate": 1.37
+          "turnoverRate": null
         },
         {
           "date": "2026-06-15",
@@ -12543,7 +12543,7 @@
           "high": 15.81,
           "low": 15.48,
           "volume": 48549.0,
-          "turnoverRate": 1.01
+          "turnoverRate": null
         },
         {
           "date": "2026-06-16",
@@ -12552,7 +12552,7 @@
           "high": 15.75,
           "low": 15.33,
           "volume": 42131.0,
-          "turnoverRate": 0.88
+          "turnoverRate": null
         },
         {
           "date": "2026-06-17",
@@ -12561,7 +12561,7 @@
           "high": 15.59,
           "low": 15.2,
           "volume": 47042.0,
-          "turnoverRate": 0.98
+          "turnoverRate": null
         },
         {
           "date": "2026-06-18",
@@ -12570,7 +12570,7 @@
           "high": 15.46,
           "low": 15.14,
           "volume": 56253.0,
-          "turnoverRate": 1.17
+          "turnoverRate": null
         },
         {
           "date": "2026-06-22",
@@ -12579,7 +12579,7 @@
           "high": 15.42,
           "low": 14.95,
           "volume": 52378.0,
-          "turnoverRate": 1.09
+          "turnoverRate": null
         },
         {
           "date": "2026-06-23",
@@ -12588,7 +12588,7 @@
           "high": 15.54,
           "low": 15.09,
           "volume": 52742.0,
-          "turnoverRate": 1.1
+          "turnoverRate": null
         },
         {
           "date": "2026-06-24",
@@ -12597,7 +12597,7 @@
           "high": 15.25,
           "low": 14.73,
           "volume": 47127.0,
-          "turnoverRate": 0.98
+          "turnoverRate": null
         },
         {
           "date": "2026-06-25",
@@ -12606,7 +12606,7 @@
           "high": 14.85,
           "low": 14.27,
           "volume": 55904.0,
-          "turnoverRate": 1.17
+          "turnoverRate": null
         },
         {
           "date": "2026-06-26",
@@ -12615,7 +12615,7 @@
           "high": 14.8,
           "low": 14.17,
           "volume": 50123.0,
-          "turnoverRate": 1.05
+          "turnoverRate": null
         },
         {
           "date": "2026-06-29",
@@ -12624,7 +12624,7 @@
           "high": 15.25,
           "low": 13.77,
           "volume": 109496.0,
-          "turnoverRate": 2.28
+          "turnoverRate": null
         },
         {
           "date": "2026-06-30",
@@ -12633,7 +12633,7 @@
           "high": 15.11,
           "low": 14.58,
           "volume": 54687.0,
-          "turnoverRate": 1.14
+          "turnoverRate": null
         },
         {
           "date": "2026-07-01",
@@ -12642,7 +12642,7 @@
           "high": 15.67,
           "low": 14.7,
           "volume": 68583.0,
-          "turnoverRate": 1.43
+          "turnoverRate": null
         },
         {
           "date": "2026-07-02",
@@ -12651,7 +12651,7 @@
           "high": 15.45,
           "low": 14.98,
           "volume": 47694.0,
-          "turnoverRate": 0.99
+          "turnoverRate": null
         },
         {
           "date": "2026-07-03",
@@ -12660,7 +12660,7 @@
           "high": 15.13,
           "low": 14.73,
           "volume": 53529.0,
-          "turnoverRate": 1.12
+          "turnoverRate": null
         },
         {
           "date": "2026-07-06",
@@ -12669,7 +12669,7 @@
           "high": 14.96,
           "low": 14.44,
           "volume": 52595.0,
-          "turnoverRate": 1.1
+          "turnoverRate": null
         },
         {
           "date": "2026-07-07",
@@ -12678,7 +12678,7 @@
           "high": 14.91,
           "low": 14.17,
           "volume": 60803.0,
-          "turnoverRate": 1.27
+          "turnoverRate": null
         },
         {
           "date": "2026-07-08",
@@ -12687,7 +12687,7 @@
           "high": 14.86,
           "low": 14.44,
           "volume": 46593.0,
-          "turnoverRate": 0.97
+          "turnoverRate": null
         },
         {
           "date": "2026-07-09",
@@ -12696,7 +12696,7 @@
           "high": 14.62,
           "low": 14.25,
           "volume": 46614.0,
-          "turnoverRate": 0.97
+          "turnoverRate": null
         },
         {
           "date": "2026-07-10",
@@ -12705,7 +12705,7 @@
           "high": 15.05,
           "low": 14.26,
           "volume": 51578.0,
-          "turnoverRate": 1.08
+          "turnoverRate": null
         },
         {
           "date": "2026-07-13",
@@ -12714,7 +12714,7 @@
           "high": 14.75,
           "low": 14.2,
           "volume": 44693.0,
-          "turnoverRate": 0.93
+          "turnoverRate": null
         },
         {
           "date": "2026-07-14",
@@ -12723,7 +12723,7 @@
           "high": 14.41,
           "low": 14.04,
           "volume": 31576.0,
-          "turnoverRate": 0.66
+          "turnoverRate": null
         },
         {
           "date": "2026-07-15",
@@ -12732,7 +12732,7 @@
           "high": 15.08,
           "low": 14.0,
           "volume": 73791.0,
-          "turnoverRate": 1.54
+          "turnoverRate": null
         },
         {
           "date": "2026-07-16",
@@ -12741,7 +12741,7 @@
           "high": 15.59,
           "low": 14.81,
           "volume": 60195.0,
-          "turnoverRate": 1.26
+          "turnoverRate": null
         },
         {
           "date": "2026-07-17",
@@ -12750,7 +12750,7 @@
           "high": 15.19,
           "low": 14.3,
           "volume": 51377.0,
-          "turnoverRate": 1.07
+          "turnoverRate": null
         },
         {
           "date": "2026-07-20",
@@ -12759,7 +12759,7 @@
           "high": 14.97,
           "low": 14.25,
           "volume": 63530.0,
-          "turnoverRate": 1.33
+          "turnoverRate": null
         },
         {
           "date": "2026-07-21",
@@ -12768,7 +12768,7 @@
           "high": 14.5,
           "low": 14.04,
           "volume": 81745.0,
-          "turnoverRate": 1.7
+          "turnoverRate": null
         },
         {
           "date": "2026-07-22",
@@ -12777,7 +12777,7 @@
           "high": 14.26,
           "low": 13.85,
           "volume": 68825.0,
-          "turnoverRate": 1.44
+          "turnoverRate": null
         },
         {
           "date": "2026-07-23",
@@ -12786,7 +12786,7 @@
           "high": 14.43,
           "low": 14.01,
           "volume": 39433.0,
-          "turnoverRate": 0.82
+          "turnoverRate": null
         },
         {
           "date": "2026-07-24",
@@ -12795,7 +12795,7 @@
           "high": 14.39,
           "low": 13.95,
           "volume": 35437.0,
-          "turnoverRate": 0.74
+          "turnoverRate": null
         },
         {
           "date": "2026-07-27",
@@ -12804,7 +12804,7 @@
           "high": 14.31,
           "low": 13.83,
           "volume": 39929.0,
-          "turnoverRate": 0.83
+          "turnoverRate": null
         },
         {
           "date": "2026-07-28",
@@ -12813,7 +12813,7 @@
           "high": 14.51,
           "low": 14.12,
           "volume": 49482.0,
-          "turnoverRate": 1.03
+          "turnoverRate": null
         },
         {
           "date": "2026-07-29",
@@ -12822,7 +12822,7 @@
           "high": 15.32,
           "low": 14.37,
           "volume": 124247.0,
-          "turnoverRate": 2.59
+          "turnoverRate": null
         },
         {
           "date": "2026-07-30",
@@ -12831,7 +12831,7 @@
           "high": 16.0,
           "low": 14.86,
           "volume": 142980.0,
-          "turnoverRate": 2.98
+          "turnoverRate": null
         },
         {
           "date": "2026-07-31",
@@ -12840,7 +12840,7 @@
           "high": 15.32,
           "low": 14.6,
           "volume": 126213.0,
-          "turnoverRate": 2.63
+          "turnoverRate": null
         },
         {
           "date": "2026-08-03",
@@ -12849,7 +12849,7 @@
           "high": 15.4,
           "low": 14.95,
           "volume": 92534.0,
-          "turnoverRate": 1.93
+          "turnoverRate": null
         },
         {
           "date": "2026-08-04",
@@ -12858,7 +12858,7 @@
           "high": 15.49,
           "low": 15.01,
           "volume": 62499.0,
-          "turnoverRate": 1.3
+          "turnoverRate": null
         },
         {
           "date": "2026-08-05",
@@ -12867,7 +12867,7 @@
           "high": 15.6,
           "low": 15.1,
           "volume": 88588.0,
-          "turnoverRate": 1.85
+          "turnoverRate": null
         },
         {
           "date": "2026-08-06",
@@ -12876,7 +12876,7 @@
           "high": 15.85,
           "low": 15.18,
           "volume": 73616.0,
-          "turnoverRate": 1.54
+          "turnoverRate": null
         },
         {
           "date": "2026-08-07",
@@ -12885,7 +12885,7 @@
           "high": 15.36,
           "low": 14.8,
           "volume": 75611.0,
-          "turnoverRate": 1.58
+          "turnoverRate": null
         },
         {
           "date": "2026-08-10",
@@ -12894,7 +12894,7 @@
           "high": 15.95,
           "low": 14.95,
           "volume": 115434.0,
-          "turnoverRate": 2.41
+          "turnoverRate": null
         },
         {
           "date": "2026-08-11",
@@ -12903,7 +12903,7 @@
           "high": 15.84,
           "low": 15.42,
           "volume": 58251.0,
-          "turnoverRate": 1.21
+          "turnoverRate": null
         },
         {
           "date": "2026-08-12",
@@ -12912,7 +12912,7 @@
           "high": 16.15,
           "low": 15.11,
           "volume": 152710.0,
-          "turnoverRate": 3.19
+          "turnoverRate": null
         },
         {
           "date": "2026-08-13",
@@ -12921,7 +12921,7 @@
           "high": 17.45,
           "low": 15.76,
           "volume": 192333.0,
-          "turnoverRate": 4.01
+          "turnoverRate": null
         },
         {
           "date": "2026-08-14",
@@ -12930,7 +12930,7 @@
           "high": 19.2,
           "low": 17.96,
           "volume": 574649.0,
-          "turnoverRate": 11.99
+          "turnoverRate": null
         },
         {
           "date": "2026-08-17",
@@ -12939,7 +12939,7 @@
           "high": 18.7,
           "low": 17.88,
           "volume": 394447.0,
-          "turnoverRate": 8.23
+          "turnoverRate": null
         },
         {
           "date": "2026-08-18",
@@ -12948,7 +12948,7 @@
           "high": 19.26,
           "low": 17.94,
           "volume": 299989.0,
-          "turnoverRate": 6.26
+          "turnoverRate": null
         },
         {
           "date": "2026-08-19",
@@ -12957,7 +12957,7 @@
           "high": 20.1,
           "low": 18.46,
           "volume": 247928.0,
-          "turnoverRate": 5.17
+          "turnoverRate": null
         },
         {
           "date": "2026-08-20",
@@ -12966,7 +12966,7 @@
           "high": 19.04,
           "low": 18.04,
           "volume": 200363.0,
-          "turnoverRate": 4.18
+          "turnoverRate": null
         },
         {
           "date": "2026-08-21",
@@ -12975,7 +12975,7 @@
           "high": 19.08,
           "low": 18.27,
           "volume": 161713.0,
-          "turnoverRate": 3.37
+          "turnoverRate": null
         },
         {
           "date": "2026-08-24",
@@ -12984,7 +12984,7 @@
           "high": 20.44,
           "low": 18.53,
           "volume": 354059.0,
-          "turnoverRate": 7.38
+          "turnoverRate": null
         },
         {
           "date": "2026-08-25",
@@ -12993,7 +12993,7 @@
           "high": 20.64,
           "low": 19.61,
           "volume": 223212.0,
-          "turnoverRate": 4.66
+          "turnoverRate": null
         },
         {
           "date": "2026-08-26",
@@ -13002,7 +13002,7 @@
           "high": 21.28,
           "low": 19.73,
           "volume": 216722.0,
-          "turnoverRate": 4.52
+          "turnoverRate": null
         },
         {
           "date": "2026-08-27",
@@ -13011,7 +13011,7 @@
           "high": 20.89,
           "low": 19.97,
           "volume": 188348.0,
-          "turnoverRate": 3.93
+          "turnoverRate": null
         },
         {
           "date": "2026-08-28",
@@ -13020,7 +13020,7 @@
           "high": 20.19,
           "low": 19.32,
           "volume": 177235.0,
-          "turnoverRate": 3.7
+          "turnoverRate": null
         },
         {
           "date": "2026-08-31",
@@ -13029,7 +13029,7 @@
           "high": 19.9,
           "low": 19.2,
           "volume": 181935.0,
-          "turnoverRate": 3.79
+          "turnoverRate": null
         },
         {
           "date": "2026-09-01",
@@ -13038,7 +13038,7 @@
           "high": 20.99,
           "low": 19.3,
           "volume": 223988.0,
-          "turnoverRate": 4.67
+          "turnoverRate": null
         },
         {
           "date": "2026-09-02",
@@ -13047,7 +13047,7 @@
           "high": 22.26,
           "low": 20.8,
           "volume": 248265.0,
-          "turnoverRate": 5.18
+          "turnoverRate": null
         },
         {
           "date": "2026-09-03",
@@ -13056,7 +13056,7 @@
           "high": 22.6,
           "low": 20.69,
           "volume": 250431.0,
-          "turnoverRate": 5.22
+          "turnoverRate": null
         },
         {
           "date": "2026-09-04",
@@ -13065,7 +13065,7 @@
           "high": 24.07,
           "low": 22.5,
           "volume": 168616.0,
-          "turnoverRate": 3.52
+          "turnoverRate": null
         },
         {
           "date": "2026-09-07",
@@ -13074,7 +13074,7 @@
           "high": 25.68,
           "low": 23.2,
           "volume": 423046.0,
-          "turnoverRate": 8.82
+          "turnoverRate": null
         },
         {
           "date": "2026-09-08",
@@ -13083,7 +13083,7 @@
           "high": 24.66,
           "low": 22.6,
           "volume": 379484.0,
-          "turnoverRate": 7.91
+          "turnoverRate": null
         },
         {
           "date": "2026-09-09",
@@ -13092,7 +13092,7 @@
           "high": 25.3,
           "low": 23.01,
           "volume": 332171.0,
-          "turnoverRate": 6.93
+          "turnoverRate": null
         },
         {
           "date": "2026-09-10",
@@ -13101,7 +13101,7 @@
           "high": 26.98,
           "low": 24.08,
           "volume": 319116.0,
-          "turnoverRate": 6.66
+          "turnoverRate": null
         },
         {
           "date": "2026-09-11",
@@ -13110,7 +13110,7 @@
           "high": 24.51,
           "low": 23.4,
           "volume": 213230.0,
-          "turnoverRate": 4.45
+          "turnoverRate": null
         },
         {
           "date": "2026-09-14",
@@ -13119,7 +13119,7 @@
           "high": 23.97,
           "low": 23.0,
           "volume": 164746.0,
-          "turnoverRate": 3.44
+          "turnoverRate": null
         },
         {
           "date": "2026-09-15",
@@ -13128,7 +13128,7 @@
           "high": 25.75,
           "low": 23.68,
           "volume": 202469.0,
-          "turnoverRate": 4.22
+          "turnoverRate": null
         },
         {
           "date": "2026-09-16",
@@ -13137,7 +13137,7 @@
           "high": 28.33,
           "low": 25.17,
           "volume": 251342.0,
-          "turnoverRate": 5.24
+          "turnoverRate": null
         },
         {
           "date": "2026-09-17",
@@ -13146,7 +13146,7 @@
           "high": 30.74,
           "low": 27.67,
           "volume": 414056.0,
-          "turnoverRate": 8.64
+          "turnoverRate": null
         },
         {
           "date": "2026-09-18",
@@ -13155,7 +13155,7 @@
           "high": 32.84,
           "low": 30.11,
           "volume": 228273.0,
-          "turnoverRate": 4.76
+          "turnoverRate": null
         },
         {
           "date": "2026-09-21",
@@ -13164,7 +13164,7 @@
           "high": 36.12,
           "low": 32.26,
           "volume": 344749.0,
-          "turnoverRate": 7.19
+          "turnoverRate": null
         },
         {
           "date": "2026-09-22",
@@ -13173,7 +13173,7 @@
           "high": 39.33,
           "low": 36.1,
           "volume": 484441.0,
-          "turnoverRate": 10.1
+          "turnoverRate": null
         },
         {
           "date": "2026-09-23",
@@ -13182,7 +13182,7 @@
           "high": 41.21,
           "low": 35.56,
           "volume": 693005.0,
-          "turnoverRate": 14.45
+          "turnoverRate": null
         },
         {
           "date": "2026-09-24",
@@ -13191,7 +13191,7 @@
           "high": 39.5,
           "low": 37.3,
           "volume": 556759.0,
-          "turnoverRate": 11.61
+          "turnoverRate": null
         },
         {
           "date": "2026-09-28",
@@ -13200,7 +13200,7 @@
           "high": 41.84,
           "low": 40.19,
           "volume": 539157.0,
-          "turnoverRate": 11.25
+          "turnoverRate": null
         },
         {
           "date": "2026-09-29",
@@ -13209,7 +13209,7 @@
           "high": 41.43,
           "low": 37.66,
           "volume": 70056.0,
-          "turnoverRate": 1.46
+          "turnoverRate": null
         },
         {
           "date": "2026-09-30",
@@ -13218,7 +13218,7 @@
           "high": 40.2,
           "low": 37.3,
           "volume": 528967.0,
-          "turnoverRate": 11.03
+          "turnoverRate": null
         },
         {
           "date": "2026-10-08",
@@ -13227,7 +13227,7 @@
           "high": 41.03,
           "low": 36.0,
           "volume": 589745.0,
-          "turnoverRate": 12.3
+          "turnoverRate": null
         },
         {
           "date": "2026-10-09",
@@ -13236,7 +13236,7 @@
           "high": 40.8,
           "low": 37.35,
           "volume": 437289.0,
-          "turnoverRate": 9.12
+          "turnoverRate": null
         },
         {
           "date": "2026-10-12",
@@ -13245,7 +13245,7 @@
           "high": 41.0,
           "low": 36.25,
           "volume": 241152.0,
-          "turnoverRate": 5.03
+          "turnoverRate": null
         },
         {
           "date": "2026-10-13",
@@ -13254,7 +13254,7 @@
           "high": 35.46,
           "low": 33.3,
           "volume": 356093.0,
-          "turnoverRate": 7.43
+          "turnoverRate": null
         },
         {
           "date": "2026-10-14",
@@ -13263,7 +13263,7 @@
           "high": 34.6,
           "low": 31.17,
           "volume": 389318.0,
-          "turnoverRate": 8.12
+          "turnoverRate": null
         },
         {
           "date": "2026-10-15",
@@ -13272,7 +13272,7 @@
           "high": 31.8,
           "low": 29.58,
           "volume": 363705.0,
-          "turnoverRate": 7.59
+          "turnoverRate": null
         },
         {
           "date": "2026-10-16",
@@ -13281,7 +13281,7 @@
           "high": 30.22,
           "low": 27.83,
           "volume": 389087.0,
-          "turnoverRate": 8.12
+          "turnoverRate": null
         },
         {
           "date": "2026-10-19",
@@ -13290,7 +13290,7 @@
           "high": 27.99,
           "low": 26.22,
           "volume": 284303.0,
-          "turnoverRate": 5.93
+          "turnoverRate": null
         },
         {
           "date": "2026-10-20",
@@ -13299,7 +13299,7 @@
           "high": 27.36,
           "low": 25.98,
           "volume": 290857.0,
-          "turnoverRate": 6.07
+          "turnoverRate": null
         },
         {
           "date": "2026-10-21",
@@ -13308,7 +13308,7 @@
           "high": 27.02,
           "low": 26.23,
           "volume": 204515.0,
-          "turnoverRate": 4.27
+          "turnoverRate": null
         },
         {
           "date": "2026-10-22",
@@ -13317,7 +13317,7 @@
           "high": 26.59,
           "low": 25.04,
           "volume": 221064.0,
-          "turnoverRate": 4.61
+          "turnoverRate": null
         },
         {
           "date": "2026-10-23",
@@ -13326,7 +13326,7 @@
           "high": 26.39,
           "low": 24.14,
           "volume": 275207.0,
-          "turnoverRate": 5.74
+          "turnoverRate": null
         },
         {
           "date": "2026-10-26",
@@ -13335,7 +13335,7 @@
           "high": 25.39,
           "low": 24.0,
           "volume": 250064.0,
-          "turnoverRate": 5.22
+          "turnoverRate": null
         },
         {
           "date": "2026-10-27",
@@ -13344,7 +13344,7 @@
           "high": 24.33,
           "low": 23.11,
           "volume": 192063.0,
-          "turnoverRate": 4.01
+          "turnoverRate": null
         },
         {
           "date": "2026-10-28",
@@ -13353,7 +13353,7 @@
           "high": 23.6,
           "low": 22.61,
           "volume": 185623.0,
-          "turnoverRate": 3.87
+          "turnoverRate": null
         },
         {
           "date": "2026-10-29",
@@ -13362,7 +13362,7 @@
           "high": 23.28,
           "low": 21.61,
           "volume": 210890.0,
-          "turnoverRate": 4.4
+          "turnoverRate": null
         },
         {
           "date": "2026-10-30",
@@ -13371,7 +13371,7 @@
           "high": 22.99,
           "low": 20.9,
           "volume": 329047.0,
-          "turnoverRate": 6.86
+          "turnoverRate": null
         },
         {
           "date": "2026-11-02",
@@ -13380,7 +13380,7 @@
           "high": 22.87,
           "low": 21.57,
           "volume": 328262.0,
-          "turnoverRate": 6.85
+          "turnoverRate": null
         },
         {
           "date": "2026-11-03",
@@ -13389,7 +13389,7 @@
           "high": 22.98,
           "low": 21.33,
           "volume": 278293.0,
-          "turnoverRate": 5.8
+          "turnoverRate": null
         },
         {
           "date": "2026-11-04",
@@ -13398,7 +13398,7 @@
           "high": 21.85,
           "low": 20.45,
           "volume": 264505.0,
-          "turnoverRate": 5.52
+          "turnoverRate": null
         },
         {
           "date": "2026-11-05",
@@ -13407,7 +13407,7 @@
           "high": 23.11,
           "low": 21.54,
           "volume": 255187.0,
-          "turnoverRate": 5.32
+          "turnoverRate": null
         },
         {
           "date": "2026-11-06",
@@ -13416,7 +13416,7 @@
           "high": 22.98,
           "low": 21.41,
           "volume": 241760.0,
-          "turnoverRate": 5.04
+          "turnoverRate": null
         },
         {
           "date": "2026-11-09",
@@ -13425,7 +13425,7 @@
           "high": 23.33,
           "low": 21.71,
           "volume": 247141.0,
-          "turnoverRate": 5.15
+          "turnoverRate": null
         },
         {
           "date": "2026-11-10",
@@ -13434,7 +13434,7 @@
           "high": 23.89,
           "low": 22.6,
           "volume": 291853.0,
-          "turnoverRate": 6.09
+          "turnoverRate": null
         },
         {
           "date": "2026-11-11",
@@ -13443,7 +13443,7 @@
           "high": 23.72,
           "low": 22.1,
           "volume": 298075.0,
-          "turnoverRate": 6.22
+          "turnoverRate": null
         },
         {
           "date": "2026-11-12",
@@ -13452,7 +13452,7 @@
           "high": 23.75,
           "low": 22.4,
           "volume": 324737.0,
-          "turnoverRate": 6.77
+          "turnoverRate": null
         },
         {
           "date": "2026-11-13",
@@ -13461,7 +13461,7 @@
           "high": 22.71,
           "low": 21.08,
           "volume": 295081.0,
-          "turnoverRate": 6.15
+          "turnoverRate": null
         },
         {
           "date": "2026-11-16",
@@ -13470,7 +13470,7 @@
           "high": 21.44,
           "low": 20.39,
           "volume": 223794.0,
-          "turnoverRate": 4.67
+          "turnoverRate": null
         },
         {
           "date": "2026-11-17",
@@ -13479,7 +13479,7 @@
           "high": 20.95,
           "low": 20.13,
           "volume": 146013.0,
-          "turnoverRate": 3.05
+          "turnoverRate": null
         },
         {
           "date": "2026-11-18",
@@ -13488,7 +13488,7 @@
           "high": 20.97,
           "low": 19.74,
           "volume": 145585.0,
-          "turnoverRate": 3.04
+          "turnoverRate": null
         },
         {
           "date": "2026-11-19",
@@ -13497,7 +13497,7 @@
           "high": 20.18,
           "low": 19.32,
           "volume": 127984.0,
-          "turnoverRate": 2.67
+          "turnoverRate": null
         },
         {
           "date": "2026-11-20",
@@ -13506,7 +13506,7 @@
           "high": 19.1,
           "low": 18.19,
           "volume": 154232.0,
-          "turnoverRate": 3.22
+          "turnoverRate": null
         },
         {
           "date": "2026-11-23",
@@ -13515,7 +13515,7 @@
           "high": 19.42,
           "low": 17.66,
           "volume": 207457.0,
-          "turnoverRate": 4.33
+          "turnoverRate": null
         },
         {
           "date": "2026-11-24",
@@ -13524,7 +13524,7 @@
           "high": 19.98,
           "low": 19.11,
           "volume": 134932.0,
-          "turnoverRate": 2.81
+          "turnoverRate": null
         },
         {
           "date": "2026-11-25",
@@ -13533,7 +13533,7 @@
           "high": 19.94,
           "low": 18.88,
           "volume": 147142.0,
-          "turnoverRate": 3.07
+          "turnoverRate": null
         },
         {
           "date": "2026-11-26",
@@ -13542,7 +13542,7 @@
           "high": 19.72,
           "low": 18.97,
           "volume": 131925.0,
-          "turnoverRate": 2.75
+          "turnoverRate": null
         },
         {
           "date": "2026-11-27",
@@ -13551,7 +13551,7 @@
           "high": 19.93,
           "low": 18.86,
           "volume": 190838.0,
-          "turnoverRate": 3.98
+          "turnoverRate": null
         },
         {
           "date": "2026-11-30",
@@ -13560,7 +13560,7 @@
           "high": 20.45,
           "low": 19.62,
           "volume": 186183.0,
-          "turnoverRate": 3.88
+          "turnoverRate": null
         },
         {
           "date": "2026-12-01",
@@ -13569,7 +13569,7 @@
           "high": 20.55,
           "low": 20.07,
           "volume": 142199.0,
-          "turnoverRate": 2.97
+          "turnoverRate": null
         },
         {
           "date": "2026-12-02",
@@ -13578,7 +13578,7 @@
           "high": 21.09,
           "low": 20.17,
           "volume": 210107.0,
-          "turnoverRate": 4.38
+          "turnoverRate": null
         },
         {
           "date": "2026-12-03",
@@ -13587,7 +13587,7 @@
           "high": 21.06,
           "low": 20.24,
           "volume": 150076.0,
-          "turnoverRate": 3.13
+          "turnoverRate": null
         },
         {
           "date": "2026-12-04",
@@ -13596,7 +13596,7 @@
           "high": 20.98,
           "low": 19.98,
           "volume": 187707.0,
-          "turnoverRate": 3.91
+          "turnoverRate": null
         },
         {
           "date": "2026-12-07",
@@ -13605,7 +13605,7 @@
           "high": 22.02,
           "low": 19.77,
           "volume": 189152.0,
-          "turnoverRate": 3.95
+          "turnoverRate": null
         },
         {
           "date": "2026-12-08",
@@ -13614,12 +13614,14 @@
           "high": 24.22,
           "low": 22.8,
           "volume": 509542.0,
-          "turnoverRate": 10.63
+          "turnoverRate": null
         }
       ],
-      "priceSource": "东方财富直连前复权",
-      "volumeUnit": "手",
-      "sourceFailures": [],
+      "priceSource": "腾讯备用前复权",
+      "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
+      "sourceFailures": [
+        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+      ],
       "research": {
         "ruleVersion": "2.0",
         "maxBoards": 2,
@@ -191024,7 +191026,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -192442,7 +192444,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -193860,7 +193862,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -198114,7 +198116,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -202368,7 +202370,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -206622,7 +206624,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -209484,7 +209486,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -223677,7 +223679,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -227931,7 +227933,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -232185,7 +232187,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -235021,7 +235023,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -243542,7 +243544,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -250632,7 +250634,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -256330,7 +256332,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -270510,7 +270512,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -279031,7 +279033,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "research": {
         "ruleVersion": "2.0",
@@ -286121,7 +286123,7 @@
       "priceSource": "腾讯备用前复权",
       "volumeUnit": "腾讯原始量（单位未核验；仅同源计算量比）",
       "sourceFailures": [
-        "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+        "东方财富直连前复权: URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "research": {
         "ruleVersion": "2.0",
