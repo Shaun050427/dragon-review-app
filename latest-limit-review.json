@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-15",
-  "observedAt": "2026-12-16T03:29:30+08:00",
+  "observedAt": "2026-12-16T10:56:23+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -822,7 +822,7 @@
     {
       "code": "002197",
       "name": "证通电子",
-      "industry": "计算机设"
+      "industry": "IT服务Ⅱ"
     },
     {
       "code": "601579",
@@ -852,16 +852,6 @@
   ],
   "broken": [
     {
-      "code": "000715",
-      "name": "中兴商业",
-      "industry": "一般零售"
-    },
-    {
-      "code": "002467",
-      "name": "二六三",
-      "industry": "通信服务"
-    },
-    {
       "code": "600396",
       "name": "华电辽能",
       "industry": "电力"
@@ -872,19 +862,29 @@
       "industry": "电力"
     },
     {
+      "code": "000715",
+      "name": "中兴商业",
+      "industry": "一般零售"
+    },
+    {
+      "code": "002467",
+      "name": "二六三",
+      "industry": "通信服务"
+    },
+    {
       "code": "600797",
       "name": "浙大网新",
+      "industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "002908",
+      "name": "德生科技",
       "industry": "IT服务Ⅱ"
     },
     {
       "code": "000888",
       "name": "峨眉山Ａ",
       "industry": "旅游及景"
-    },
-    {
-      "code": "002908",
-      "name": "德生科技",
-      "industry": "IT服务Ⅱ"
     },
     {
       "code": "603191",
