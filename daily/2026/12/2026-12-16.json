@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-16",
-  "observedAt": "2026-12-17T01:56:46+08:00",
+  "observedAt": "2026-12-17T13:43:31+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -98,6 +98,14 @@
       ]
     },
     {
+      "name": "自动化设",
+      "count": 2,
+      "codes": [
+        "603933",
+        "002979"
+      ]
+    },
+    {
       "name": "计算机设",
       "count": 2,
       "codes": [
@@ -136,10 +144,10 @@
       ]
     },
     {
-      "name": "其他电子",
+      "name": "乘用车",
       "count": 1,
       "codes": [
-        "603933"
+        "601777"
       ]
     },
     {
@@ -161,13 +169,6 @@
       "count": 1,
       "codes": [
         "000676"
-      ]
-    },
-    {
-      "name": "摩托车及",
-      "count": 1,
-      "codes": [
-        "601777"
       ]
     },
     {
@@ -206,13 +207,6 @@
       ]
     },
     {
-      "name": "自动化设",
-      "count": 1,
-      "codes": [
-        "002979"
-      ]
-    },
-    {
       "name": "装修建材",
       "count": 1,
       "codes": [
@@ -243,6 +237,17 @@
   ],
   "stocks": [
     {
+      "code": "601777",
+      "name": "千里科技",
+      "industry": "乘用车",
+      "boards": 1,
+      "firstSeal": "09:25:01",
+      "lastSeal": "09:25:01",
+      "limitStats": "1/1",
+      "turnover": 121049401.0,
+      "openCount": 0
+    },
+    {
       "code": "600376",
       "name": "首开股份",
       "industry": "房地产开",
@@ -251,17 +256,6 @@
       "lastSeal": "09:25:01",
       "limitStats": "3/3",
       "turnover": 154825168.0,
-      "openCount": 0
-    },
-    {
-      "code": "601777",
-      "name": "千里科技",
-      "industry": "摩托车及",
-      "boards": 1,
-      "firstSeal": "09:25:01",
-      "lastSeal": "09:25:01",
-      "limitStats": "1/1",
-      "turnover": 121049401.0,
       "openCount": 0
     },
     {
@@ -421,7 +415,7 @@
     {
       "code": "603933",
       "name": "睿能科技",
-      "industry": "其他电子",
+      "industry": "自动化设",
       "boards": 1,
       "firstSeal": "09:54:30",
       "lastSeal": "09:54:30",
@@ -619,7 +613,7 @@
     {
       "code": "603629",
       "name": "利通电子",
-      "industry": "消费电子"
+      "industry": "IT服务Ⅱ"
     },
     {
       "code": "000759",
@@ -674,7 +668,7 @@
     {
       "code": "600173",
       "name": "卧龙新能",
-      "industry": "房地产开"
+      "industry": "电力"
     },
     {
       "code": "002642",
