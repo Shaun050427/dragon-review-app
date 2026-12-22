@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-21",
-  "observedAt": "2026-12-22T00:50:35+08:00",
+  "observedAt": "2026-12-22T14:37:47+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -28,8 +28,8 @@
       "002045"
     ],
     "3": [
-      "000573",
       "002583",
+      "000573",
       "002368",
       "002724",
       "603578"
@@ -449,6 +449,17 @@
   ],
   "stocks": [
     {
+      "code": "002583",
+      "name": "海能达",
+      "industry": "通信设备",
+      "boards": 3,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:25:00",
+      "limitStats": "3/3",
+      "turnover": 185335138.0,
+      "openCount": 0
+    },
+    {
       "code": "000573",
       "name": "粤宏远Ａ",
       "industry": "房地产开",
@@ -468,17 +479,6 @@
       "lastSeal": "09:25:00",
       "limitStats": "2/2",
       "turnover": 78377268.0,
-      "openCount": 0
-    },
-    {
-      "code": "002583",
-      "name": "海能达",
-      "industry": "通信设备",
-      "boards": 3,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "3/3",
-      "turnover": 185335138.0,
       "openCount": 0
     },
     {
