@@ -52,10 +52,6 @@
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
     {
-      "code": "001239",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 缺指数日线/明确前复权日线"
-    },
-    {
       "code": "603838",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
@@ -120,24 +116,12 @@
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
     {
-      "code": "920092",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
-    },
-    {
       "code": "300567",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
     {
       "code": "300663",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
-    },
-    {
-      "code": "688827",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 缺指数日线/明确前复权日线"
-    },
-    {
-      "code": "688820",
-      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response | 腾讯备用前复权: ValueError: 缺指数日线/明确前复权日线"
     },
     {
       "code": "600381",
