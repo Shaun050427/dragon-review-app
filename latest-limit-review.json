@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-23",
-  "observedAt": "2026-12-23T22:52:21+08:00",
+  "observedAt": "2026-12-24T13:57:07+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -243,17 +243,6 @@
   ],
   "stocks": [
     {
-      "code": "000795",
-      "name": "英洛华",
-      "industry": "金属新材",
-      "boards": 2,
-      "firstSeal": "09:25:00",
-      "lastSeal": "14:07:06",
-      "limitStats": "2/2",
-      "turnover": 1589851520.0,
-      "openCount": 4
-    },
-    {
       "code": "002005",
       "name": "德豪润达",
       "industry": "小家电",
@@ -276,15 +265,15 @@
       "openCount": 0
     },
     {
-      "code": "000573",
-      "name": "粤宏远Ａ",
-      "industry": "房地产开",
-      "boards": 5,
-      "firstSeal": "09:30:00",
-      "lastSeal": "09:30:00",
-      "limitStats": "12/6",
-      "turnover": 420042064.0,
-      "openCount": 0
+      "code": "000795",
+      "name": "英洛华",
+      "industry": "金属新材",
+      "boards": 2,
+      "firstSeal": "09:25:00",
+      "lastSeal": "14:07:06",
+      "limitStats": "2/2",
+      "turnover": 1589851520.0,
+      "openCount": 4
     },
     {
       "code": "002918",
@@ -296,6 +285,17 @@
       "limitStats": "2/2",
       "turnover": 281000112.0,
       "openCount": 2
+    },
+    {
+      "code": "000573",
+      "name": "粤宏远Ａ",
+      "industry": "房地产开",
+      "boards": 5,
+      "firstSeal": "09:30:00",
+      "lastSeal": "09:30:00",
+      "limitStats": "12/6",
+      "turnover": 420042064.0,
+      "openCount": 0
     },
     {
       "code": "603221",
