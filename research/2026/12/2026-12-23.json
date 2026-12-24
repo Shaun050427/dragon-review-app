@@ -128,6 +128,10 @@
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
     {
+      "code": "920092",
+      "reason": "东方财富直连前复权: RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
       "code": "300567",
       "reason": "日线存在缺口/停牌；均线与首次触线待人工核对"
     },
