@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-24",
-  "observedAt": "2026-12-24T22:49:09+08:00",
+  "observedAt": "2026-12-25T13:51:33+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -29,9 +29,9 @@
     ],
     "2": [
       "002005",
+      "603221",
       "002104",
       "002969",
-      "603221",
       "603122",
       "002017",
       "002086"
@@ -356,6 +356,17 @@
       "openCount": 4
     },
     {
+      "code": "603221",
+      "name": "爱丽家居",
+      "industry": "家居用品",
+      "boards": 2,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:25:00",
+      "limitStats": "4/3",
+      "turnover": 82656280.0,
+      "openCount": 0
+    },
+    {
       "code": "002104",
       "name": "恒宝股份",
       "industry": "通信设备",
@@ -364,17 +375,6 @@
       "lastSeal": "09:25:00",
       "limitStats": "4/3",
       "turnover": 157303152.0,
-      "openCount": 0
-    },
-    {
-      "code": "002212",
-      "name": "天融信",
-      "industry": "软件开发",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:25:00",
-      "limitStats": "4/2",
-      "turnover": 393507696.0,
       "openCount": 0
     },
     {
@@ -389,14 +389,14 @@
       "openCount": 0
     },
     {
-      "code": "603221",
-      "name": "爱丽家居",
-      "industry": "家居用品",
-      "boards": 2,
+      "code": "002212",
+      "name": "天融信",
+      "industry": "软件开发",
+      "boards": 1,
       "firstSeal": "09:25:00",
       "lastSeal": "09:25:00",
-      "limitStats": "4/3",
-      "turnover": 82656280.0,
+      "limitStats": "4/2",
+      "turnover": 393507696.0,
       "openCount": 0
     },
     {
@@ -1106,14 +1106,14 @@
       "industry": "家居用品"
     },
     {
-      "code": "001278",
-      "name": "一彬科技",
-      "industry": "汽车零部"
-    },
-    {
       "code": "002440",
       "name": "闰土股份",
       "industry": "化学制品"
+    },
+    {
+      "code": "001278",
+      "name": "一彬科技",
+      "industry": "汽车零部"
     },
     {
       "code": "603530",
