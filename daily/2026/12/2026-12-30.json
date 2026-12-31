@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-30",
-  "observedAt": "2026-12-30T23:04:05+08:00",
+  "observedAt": "2026-12-31T14:07:54+08:00",
   "poolChecks": {
     "down": {
       "status": "normalized",
@@ -37,8 +37,8 @@
       "605255"
     ],
     "1": [
-      "002482",
       "002543",
+      "002482",
       "600881",
       "002474",
       "600850",
@@ -285,6 +285,17 @@
   ],
   "stocks": [
     {
+      "code": "002543",
+      "name": "万和电气",
+      "industry": "厨卫电器",
+      "boards": 1,
+      "firstSeal": "09:25:00",
+      "lastSeal": "09:42:00",
+      "limitStats": "1/1",
+      "turnover": 104398731.0,
+      "openCount": 1
+    },
+    {
       "code": "000402",
       "name": "金 融 街",
       "industry": "房地产开",
@@ -305,17 +316,6 @@
       "limitStats": "1/1",
       "turnover": 247599720.0,
       "openCount": 2
-    },
-    {
-      "code": "002543",
-      "name": "万和电气",
-      "industry": "厨卫电器",
-      "boards": 1,
-      "firstSeal": "09:25:00",
-      "lastSeal": "09:42:00",
-      "limitStats": "1/1",
-      "turnover": 104398731.0,
-      "openCount": 1
     },
     {
       "code": "002912",
